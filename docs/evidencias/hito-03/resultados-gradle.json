@@ -1,0 +1,49 @@
+{
+  "assembleDebug": "correcto",
+  "testDebugUnitTest": [
+    {
+      "suite": "pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "lintDebug": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "connectedDebugAndroidTest": {
+    "first_run": {
+      "tests": 40,
+      "passed": 26,
+      "failed": 14,
+      "reason": "RootViewWithoutFocusException con diálogo System UI ANR visible"
+    },
+    "repeat": {
+      "started": 26,
+      "finished": 24,
+      "failures_logged": 0,
+      "status": "interrumpida por solicitud del usuario; sin resultado JUnit completo"
+    },
+    "pending_new_test": "returningToScrolledUnitListRefreshesTheDetachedHeaderTotal"
+  },
+  "flags": [
+    "Windows-ROOT",
+    "max-workers=1",
+    "Gradle Xmx1024m"
+  ],
+  "date": "2026-12-01",
+  "scope": "assembleDebug, 33 unitarias y lint 0/0 verificados antes del último ajuste de referencia de cabecera. El árbol final requiere recompilar y ejecutar las 41 instrumentadas."
+}

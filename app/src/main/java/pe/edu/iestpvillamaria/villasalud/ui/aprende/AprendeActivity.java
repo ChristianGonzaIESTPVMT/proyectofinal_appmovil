@@ -47,6 +47,7 @@ public class AprendeActivity extends BaseActivity {
     @Override
     protected void onResume() {
         super.onResume();
+        LearningUi.refreshContinue(findViewById(R.id.screen_root));
         // Volver del formulario actualiza la bienvenida sin recrear la pantalla ni el perfil.
         try {
             LocalProfile profile = new ProfileRepository(this).getProfile();

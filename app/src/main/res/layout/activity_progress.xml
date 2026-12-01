@@ -34,18 +34,21 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:id="@+id/progress_summary_title"
                 android:text="@string/progress_empty_title"
                 android:textAppearance="@style/Text.Villa.Section"
                 android:layout_marginTop="@dimen/space_xl"/>
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:id="@+id/progress_summary_body"
                 android:text="@string/progress_empty_description"
                 android:textAppearance="@style/Text.Villa.Secondary"
                 android:layout_marginTop="@dimen/space_md"/>
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:id="@+id/progress_summary_note"
                 android:text="@string/progress_local_note"
                 android:textAppearance="@style/Text.Villa.Caption"
                 android:layout_marginTop="@dimen/space_lg"/>

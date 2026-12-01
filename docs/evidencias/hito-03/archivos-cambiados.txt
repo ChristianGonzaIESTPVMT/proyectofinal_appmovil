@@ -1,0 +1,59 @@
+ M AGENTS.md
+ M README.md
+ M app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/database/ProfileDatabaseTest.java
+ M app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/ui/NavigationTest.java
+ M app/src/main/AndroidManifest.xml
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/database/DatabaseSchema.java
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/database/VillaSaludDbHelper.java
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/AprendeActivity.java
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/UnidadesActivity.java
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/competencias/FichaUnidadActivity.java
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/inicio/InicioActivity.java
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/progreso/ProgresoActivity.java
+ M app/src/main/res/layout/activity_curriculum_unit.xml
+ M app/src/main/res/layout/activity_dashboard.xml
+ M app/src/main/res/layout/activity_home.xml
+ M app/src/main/res/layout/activity_progress.xml
+ M app/src/main/res/values/strings.xml
+ M docs/IDENTIDAD_VISUAL.md
+ M docs/PLAN_DESARROLLO.md
+ M docs/RECURSOS_MULTIMEDIA.md
+ M docs/REQUERIMIENTOS.md
+?? app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/data/LearningContentTest.java
+?? app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/database/LearningDatabaseTest.java
+?? app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/ui/LearningNavigationTest.java
+?? app/src/main/assets/content/LEEME.md
+?? app/src/main/assets/content/learning_lessons.json
+?? app/src/main/assets/content/learning_units.json
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/data/LearningProgressRepository.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/data/LearningRepository.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/LearningCatalog.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/LearningLesson.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/LearningProgress.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/LearningReference.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/LearningUnit.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/LearningActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/LearningLessonAdapter.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/LearningUi.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/LearningUnitAdapter.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/LeccionActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/UnidadAprendizajeActivity.java
+?? app/src/main/res/drawable/ic_learning_aid.xml
+?? app/src/main/res/drawable/ic_learning_body.xml
+?? app/src/main/res/drawable/ic_learning_care.xml
+?? app/src/main/res/drawable/ic_learning_community.xml
+?? app/src/main/res/drawable/ic_learning_nutrition.xml
+?? app/src/main/res/drawable/ic_learning_shield.xml
+?? app/src/main/res/drawable/ic_learning_vitals.xml
+?? app/src/main/res/layout/activity_learning_lesson.xml
+?? app/src/main/res/layout/header_learning_unit.xml
+?? app/src/main/res/layout/header_learning_units.xml
+?? app/src/main/res/layout/include_learning_continue.xml
+?? app/src/main/res/layout/item_learning_lesson.xml
+?? app/src/main/res/layout/item_learning_link.xml
+?? app/src/main/res/layout/item_learning_section.xml
+?? app/src/main/res/layout/item_learning_unit.xml
+?? app/src/main/res/values/strings_learning.xml
+?? app/src/test/java/pe/edu/iestpvillamaria/villasalud/models/LearningCatalogTest.java
+?? docs/HITO_03.md
+?? docs/evidencias/hito-03/

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-01T12:23:00.211Z" hostname="DESKTOP-2U3S037" time="0.051">
+  <properties/>
+  <testcase name="adjacentLessonsStayInTheirUnit" classname="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" time="0.011"/>
+  <testcase name="rejectsArtificialCurriculumRelations" classname="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" time="0.002"/>
+  <testcase name="rejectsDuplicateIdentifiers" classname="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" time="0.004"/>
+  <testcase name="rejectsEmptyRequiredText" classname="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" time="0.003"/>
+  <testcase name="rejectsUnverifiedClaimsAndMissingReferences" classname="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" time="0.005"/>
+  <testcase name="calculatesRealRoundedDownProgressAndIgnoresStaleIds" classname="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" time="0.005"/>
+  <testcase name="validatesEightUnitsAndThreeOrderedLessonsEach" classname="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" time="0.005"/>
+  <testcase name="completedUnitReturnsFirstLessonForReviewAndNeverExceedsHundred" classname="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" time="0.006"/>
+  <testcase name="rejectsMissingParentAndOrderGaps" classname="pe.edu.iestpvillamaria.villasalud.models.LearningCatalogTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

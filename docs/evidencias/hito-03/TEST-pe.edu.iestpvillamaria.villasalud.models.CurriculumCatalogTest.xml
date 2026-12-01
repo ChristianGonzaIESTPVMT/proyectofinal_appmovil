@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-01T12:23:00.083Z" hostname="DESKTOP-2U3S037" time="0.112">
+  <properties/>
+  <testcase name="rejectsOverlappingModuleSemesters" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.029"/>
+  <testcase name="rejectsUnknownModuleRelationship" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.006"/>
+  <testcase name="acceptsConsistentSixSemesterCatalog" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.002"/>
+  <testcase name="rejectsDuplicateModuleIds" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.002"/>
+  <testcase name="exposesUnmodifiableMasterLists" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.013"/>
+  <testcase name="filtersWithoutChangingCatalog" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.002"/>
+  <testcase name="rejectsDuplicateUnitIds" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.001"/>
+  <testcase name="findsStableIds" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.002"/>
+  <testcase name="rejectsEmptyContent" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.001"/>
+  <testcase name="rejectsBlankTopics" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.002"/>
+  <testcase name="rejectsUnitInWrongSemester" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.002"/>
+  <testcase name="unknownOrMissingIdReturnsNull" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.002"/>
+  <testcase name="rejectsHoursThatDoNotMatchModule" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.003"/>
+  <testcase name="rejectsUnstableIdAndInvalidCredits" classname="pe.edu.iestpvillamaria.villasalud.models.CurriculumCatalogTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

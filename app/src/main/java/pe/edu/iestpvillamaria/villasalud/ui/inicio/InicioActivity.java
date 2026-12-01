@@ -1,4 +1,5 @@
 package pe.edu.iestpvillamaria.villasalud.ui.inicio;
+import pe.edu.iestpvillamaria.villasalud.ui.aprende.LearningUi;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -32,6 +33,11 @@ public class InicioActivity extends BaseActivity {
         // Consumir el dato evita repetir la navegación después de rotar la pantalla.
         intent.removeExtra(Navigation.EXTRA_DESTINATION);
         Navigation.openFromHome(this, destination);
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        LearningUi.refreshContinue(findViewById(R.id.screen_root));
     }
 
     @Override

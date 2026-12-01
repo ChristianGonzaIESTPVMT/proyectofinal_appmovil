@@ -89,7 +89,8 @@ public class NavigationTest {
             for (int title : new int[]{R.string.units_title, R.string.instruments_title,
                     R.string.activities_title, R.string.quizzes_title}) {
                 onView(withText(title)).perform(scrollTo(), click());
-                onView(withText(R.string.pending_label)).check(matches(isDisplayed()));
+                if (title == R.string.units_title) onView(withId(R.id.screen_heading)).check(matches(withText(R.string.learning_catalog)));
+                else onView(withText(R.string.pending_label)).check(matches(isDisplayed()));
                 checkNavigation(R.id.nav_learn);
                 pressBack();
             }

@@ -94,3 +94,15 @@ Las notas de validación usan superficie clara y borde de advertencia; errores d
 usan texto rojo; el icono de información usa el color ya existente. Así se aplican los
 colores que H1 reservaba para estados futuros. La advertencia Overdraw en include_back
 se exceptúa solo allí: el ripple pertenece a un control incluido, no al fondo de ventana.
+
+## Aplicación en H3
+
+ListView/ArrayAdapter muestran unidades y lecciones sin listas anidadas. Las cabeceras se
+desplazan con el contenido. ProgressBar horizontal muestra el porcentaje entero real; un
+TextView contiguo informa conteo y porcentaje para lectores de pantalla. No se comunica
+finalización solo mediante color. AlertDialog confirma la lectura y ofrece siguiente o
+volver. Siete VectorDrawable originales y el libro existente identifican temas; son
+símbolos referenciales, decorativos junto a sus títulos, no ilustraciones anatómicas.
+Los textos conservan 16 sp, superficies, colores y dimensiones de H1. Los botones permiten
+varias líneas y al menos 52 dp. Los controles anterior/siguiente se apilan para permitir
+texto al 200 %. No se añadieron dependencias, fuentes ni animaciones.

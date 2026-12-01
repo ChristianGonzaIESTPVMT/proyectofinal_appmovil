@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space_lg">
+        <include layout="@layout/include_back"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_breadcrumb" android:textAppearance="@style/Text.Villa.Eyebrow" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/screen_heading" android:textAppearance="@style/Text.Villa.Title" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_objective" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_objective" android:textAppearance="@style/Text.Villa.Body" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_intro" android:textAppearance="@style/Text.Villa.Secondary" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_fundamentals" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_fundamentals" android:textAppearance="@style/Text.Villa.Body" android:layout_marginTop="@dimen/space_lg"/>
+        <LinearLayout android:id="@+id/lesson_sections" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_example" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_example" android:textAppearance="@style/Text.Villa.Body" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_keys" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_keys" android:textAppearance="@style/Text.Villa.Body" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_summary" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_summary" android:textAppearance="@style/Text.Villa.Body" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_references" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:id="@+id/lesson_references" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_sm" android:autoLink="web"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_validation" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_scope" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_lg"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_progress" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_lg"/>
+        <ProgressBar android:id="@+id/learning_bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="@dimen/space_sm" android:layout_marginTop="@dimen/space_sm" android:max="100" android:progressTint="@color/brand_deep_teal" android:importantForAccessibility="no"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_state" android:textAppearance="@style/Text.Villa.Eyebrow" android:layout_marginTop="@dimen/space_lg"/>
+        <androidx.appcompat.widget.AppCompatButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_complete" style="@style/Widget.Villa.Button" android:text="@string/learning_complete" android:layout_marginTop="@dimen/space_lg"/>
+        <androidx.appcompat.widget.AppCompatButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_previous" style="@style/Widget.Villa.Button.Outline" android:text="@string/learning_previous" android:layout_marginTop="@dimen/space_lg"/>
+        <androidx.appcompat.widget.AppCompatButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/lesson_next" style="@style/Widget.Villa.Button.Outline" android:text="@string/learning_next" android:layout_marginTop="@dimen/space_lg"/>
+    </LinearLayout>
+</ScrollView>

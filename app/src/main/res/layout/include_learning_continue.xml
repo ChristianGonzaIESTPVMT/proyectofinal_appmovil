@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/learning_continue_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone" android:padding="@dimen/space_lg" android:background="@drawable/bg_soft" android:layout_marginTop="@dimen/space_lg">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_continue" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_last_title" android:textAppearance="@style/Text.Villa.Body" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_total" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_lg"/>
+    <androidx.appcompat.widget.AppCompatButton android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_continue_button" style="@style/Widget.Villa.Button" android:text="@string/learning_resume" android:layout_marginTop="@dimen/space_lg"/>
+</LinearLayout>

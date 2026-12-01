@@ -1,4 +1,15 @@
 package pe.edu.iestpvillamaria.villasalud.ui.competencias;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import android.view.View;
+import pe.edu.iestpvillamaria.villasalud.data.LearningRepository;
+import pe.edu.iestpvillamaria.villasalud.models.LearningUnit;
+import pe.edu.iestpvillamaria.villasalud.ui.aprende.LearningUi;
+import java.util.List;
+import java.io.IOException;
+import org.json.JSONException;
+import androidx.core.view.ViewCompat;
+import android.widget.Toast;
 
 import android.os.Bundle;
 
@@ -30,6 +41,27 @@ public class FichaUnidadActivity extends CurriculumActivity {
         setText(R.id.unit_topics, CurriculumUi.bullets(this, unit.topics));
         setText(R.id.unit_importance, unit.importance);
         setText(R.id.unit_source, unit.source);
+        addLearningLinks(unit.id);
         findViewById(R.id.unit_route_button).setOnClickListener(view -> openRoute(unit.semester));
     }
+    private void addLearningLinks(String curriculumId) {
+        LinearLayout links=findViewById(R.id.curriculum_learning_links);
+        try {
+            LearningRepository learning=
+                    new LearningRepository(this);
+            List<LearningUnit> units=learning.catalog.unitsForCurriculum(curriculumId);
+            if(units.isEmpty()) return;
+            links.setVisibility(View.VISIBLE);
+            ViewCompat.setAccessibilityHeading(findViewById(R.id.curriculum_learning_heading),true);
+            for(LearningUnit unit:units) {
+                View button=getLayoutInflater().inflate(R.layout.item_learning_link,links,false);
+                ((TextView)button).setText(unit.title);
+                button.setOnClickListener(v->LearningUi.openUnit(this,unit.id));
+                links.addView(button);
+            }
+        } catch(IOException|JSONException|IllegalArgumentException exception) {
+            Toast.makeText(this,R.string.learning_error,Toast.LENGTH_LONG).show();
+        }
+    }
+
 }

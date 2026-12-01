@@ -1,0 +1,1028 @@
+{
+  "content_version": 1,
+  "references": [
+    {
+      "id": "nci_body",
+      "title": "Introduction to the Human Body",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/body/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nci_functions",
+      "title": "Body Functions & Life Process",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nci_cardio",
+      "title": "Introduction to the Cardiovascular System",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "minsa_first",
+      "title": "Antes de auxiliar a una persona herida se debe contactar al personal de salud especializado",
+      "organization": "MINSA",
+      "url": "https://www.gob.pe/institucion/minsa/noticias/14064-minsa-antes-de-auxiliar-a-una-persona-herida-se-debe-contactar-al-personal-de-salud-especializado",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "samu",
+      "title": "Solicitar atención médica en caso de emergencia - SAMU",
+      "organization": "MINSA",
+      "url": "https://www.gob.pe/1013-solicitar-atencion-medida-en-caso-de-emergencia.samu",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "injuries",
+      "title": "Wounds and Injuries",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/woundsandinjuries.html",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "promotion",
+      "title": "Health promotion",
+      "organization": "OMS",
+      "url": "https://www.who.int/health-topics/health-promotion",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "activity",
+      "title": "Physical activity",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "diet",
+      "title": "Healthy diet",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "phc",
+      "title": "Primary health care",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "surveillance",
+      "title": "Vigilancia de las enfermedades prevenibles mediante vacunación",
+      "organization": "OPS",
+      "url": "https://www.paho.org/es/temas/inmunizacion/caja-herramientas-inmunizacion/caja-herramientas-inmunizacion-vigilancia",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "vaccines",
+      "title": "Vaccines and immunization: What is vaccination?",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "precautions",
+      "title": "Standard precautions in health care",
+      "organization": "OMS",
+      "url": "https://www.who.int/publications/m/item/standard-precautions-in-health-care",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "hands",
+      "title": "Gloves do not replace hand hygiene",
+      "organization": "OMS",
+      "url": "https://www.who.int/news/item/05-05-2025-gloves-do-not-replace-hand-hygiene---reminder-from-who",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "ppe",
+      "title": "Aide-memoire: personal protective equipment",
+      "organization": "OMS Europa",
+      "url": "https://www.who.int/europe/publications/i/item/9789289055468",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "waste",
+      "title": "Health-care waste",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/health-care-waste",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "rights",
+      "title": "WHO launches first ever Patient Safety Rights Charter",
+      "organization": "OMS",
+      "url": "https://www.who.int/news/item/18-04-2024-who-launches-first-ever-patient-safety-rights-charter",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "safety",
+      "title": "Patient safety",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "falls",
+      "title": "Falls",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/falls",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/ency/article/002341.htm",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "oximetry",
+      "title": "Pulse Oximetry",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nutrition",
+      "title": "Nutrition",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/nutrition.html",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "ins_food",
+      "title": "Guías alimentarias para la población peruana",
+      "organization": "INS",
+      "url": "https://www.gob.pe/institucion/ins/campa%C3%B1as/27708-guias-alimentarias-para-la-poblacion-peruana",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "support",
+      "title": "Nutritional Support",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/nutritionalsupport.html",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nci_respiratory",
+      "title": "Introduction to the Respiratory System",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/respiratory/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nci_urinary",
+      "title": "Introduction to the Urinary System",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/urinary/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "cdc_clean",
+      "title": "Cleaning and Disinfecting",
+      "organization": "CDC",
+      "url": "https://www.cdc.gov/hygiene/cleaning-disinfecting/index.html",
+      "consulted_on": "2026-12-01"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "learn_anatomia_01",
+      "unit_id": "learn_anatomia",
+      "order": 1,
+      "title": "Organización del cuerpo humano",
+      "objective": "Distinguir célula, tejido, órgano y sistema.",
+      "introduction": "El cuerpo tiene niveles de organización relacionados. Estudiarlos por separado ayuda a comprender el conjunto.",
+      "fundamentals": [
+        "La anatomía estudia estructuras; la fisiología estudia funciones.",
+        "Células semejantes se organizan en tejidos; varios tejidos forman órganos."
+      ],
+      "sections": [
+        {
+          "title": "De lo pequeño al conjunto",
+          "text": "Un órgano reúne tejidos que colaboran en una función. Un sistema agrupa órganos relacionados. La persona integra todos estos niveles."
+        },
+        {
+          "title": "Cómo estudiar",
+          "text": "Relaciona cada nombre con su nivel, sin confundir una parte con todo el sistema. Los esquemas de clase ayudan a ordenar la información."
+        }
+      ],
+      "example": "El corazón es un órgano del sistema cardiovascular: no es por sí solo todo el sistema.",
+      "key_concepts": [
+        "Célula",
+        "Tejido",
+        "Órgano",
+        "Sistema"
+      ],
+      "summary": "Los niveles se integran; estructura y función son formas complementarias de estudiar el cuerpo.",
+      "reference_ids": [
+        "nci_body"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_anatomia_02",
+      "unit_id": "learn_anatomia",
+      "order": 2,
+      "title": "Principales sistemas corporales",
+      "objective": "Reconocer funciones generales de varios sistemas.",
+      "introduction": "Los sistemas corporales cooperan continuamente; sus funciones no ocurren de forma aislada.",
+      "fundamentals": [
+        "El sistema nervioso participa en la coordinación.",
+        "Los sistemas respiratorio y cardiovascular colaboran en el transporte de oxígeno."
+      ],
+      "sections": [
+        {
+          "title": "Funciones compartidas",
+          "text": "El sistema digestivo participa en el aprovechamiento de alimentos. El urinario contribuye a eliminar desechos y regular el medio interno."
+        },
+        {
+          "title": "Equilibrio interno",
+          "text": "La homeostasis es la regulación del medio interno. Incluye ajustes continuos, no un estado inmóvil. Su estudio requiere considerar varios sistemas."
+        }
+      ],
+      "example": "Al caminar trabajan músculos y huesos, mientras la respiración y la circulación acompañan la actividad.",
+      "key_concepts": [
+        "Coordinación",
+        "Intercambio",
+        "Homeostasis"
+      ],
+      "summary": "Aprende la función general de cada sistema y después sus relaciones.",
+      "reference_ids": [
+        "nci_functions"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_anatomia_03",
+      "unit_id": "learn_anatomia",
+      "order": 3,
+      "title": "Órganos y funciones básicas",
+      "objective": "Relacionar órganos conocidos con funciones generales.",
+      "introduction": "Reconocer un órgano implica conocer su ubicación general y su participación en el organismo.",
+      "fundamentals": [
+        "El corazón impulsa la sangre dentro del sistema cardiovascular.",
+        "Los pulmones participan en el intercambio de oxígeno y dióxido de carbono."
+      ],
+      "sections": [
+        {
+          "title": "Funciones complementarias",
+          "text": "Los riñones contribuyen a eliminar desechos y regular los líquidos del organismo. Corazón, pulmones y riñones realizan funciones diferentes que se complementan."
+        },
+        {
+          "title": "Comprender antes de interpretar",
+          "text": "Aprender funciones generales no permite diagnosticar enfermedades. La valoración de una persona necesita formación y evaluación profesional."
+        }
+      ],
+      "example": "En un esquema educativo, relaciona corazón con circulación, pulmones con intercambio de gases y riñones con regulación y eliminación de desechos.",
+      "key_concepts": [
+        "Corazón",
+        "Pulmones",
+        "Riñones"
+      ],
+      "summary": "Los órganos cumplen funciones dentro de sistemas relacionados; no se estudian como piezas independientes.",
+      "reference_ids": [
+        "nci_cardio",
+        "nci_respiratory",
+        "nci_urinary"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_auxilios_01",
+      "unit_id": "learn_auxilios",
+      "order": 1,
+      "title": "Fundamentos de primeros auxilios",
+      "objective": "Comprender la finalidad y los límites de la ayuda inicial.",
+      "introduction": "Una situación inesperada puede requerir ayuda inmediata. La seguridad y el contacto con personal especializado son prioridades.",
+      "fundamentals": [
+        "Los primeros auxilios son una ayuda inicial, no reemplazan la atención sanitaria.",
+        "La persona que ayuda también debe evitar exponerse a peligros."
+      ],
+      "sections": [
+        {
+          "title": "Reconocer límites",
+          "text": "No improvises tratamientos ni realices maniobras para las que no tienes capacitación. La formación práctica debe ser supervisada."
+        },
+        {
+          "title": "Activar ayuda",
+          "text": "Contactar a los servicios de emergencia permite recibir orientación profesional. Explica lo que observas sin inventar diagnósticos."
+        }
+      ],
+      "example": "Ante una persona herida, un estudiante puede solicitar ayuda y describir el lugar; no necesita atribuir una enfermedad.",
+      "key_concepts": [
+        "Seguridad",
+        "Ayuda inicial",
+        "Apoyo profesional"
+      ],
+      "summary": "Reconocer el riesgo y pedir ayuda son aprendizajes iniciales esenciales.",
+      "reference_ids": [
+        "minsa_first"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_auxilios_02",
+      "unit_id": "learn_auxilios",
+      "order": 2,
+      "title": "Reconocimiento de emergencias y solicitud de ayuda",
+      "objective": "Identificar información útil al solicitar ayuda.",
+      "introduction": "Una emergencia requiere comunicación clara. En el Perú, el SAMU atiende solicitudes de emergencias médicas mediante el 106, según disponibilidad del servicio.",
+      "fundamentals": [
+        "La ubicación precisa ayuda a organizar la respuesta.",
+        "Describe lo observado y sigue las indicaciones del operador."
+      ],
+      "sections": [
+        {
+          "title": "Qué comunicar",
+          "text": "Indica dónde ocurre la situación, referencias del lugar y qué sucede. Responde las preguntas del personal; evita exagerar o minimizar los hechos."
+        },
+        {
+          "title": "Reconocer urgencia",
+          "text": "La pérdida de respuesta o una dificultad respiratoria evidente requieren atención inmediata. Esta lista orientativa no sirve para descartar otras emergencias."
+        }
+      ],
+      "example": "En una simulación de clase, practica explicar la dirección y el número de personas afectadas sin hacer una llamada real.",
+      "key_concepts": [
+        "Ubicación",
+        "Observación",
+        "Comunicación"
+      ],
+      "summary": "Solicita atención profesional y comunica hechos concretos. Los números y la cobertura deben comprobarse en los canales oficiales.",
+      "reference_ids": [
+        "samu",
+        "minsa_first"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_auxilios_03",
+      "unit_id": "learn_auxilios",
+      "order": 3,
+      "title": "Introducción a las lesiones frecuentes",
+      "objective": "Diferenciar ejemplos generales de lesión sin indicar tratamiento.",
+      "introduction": "Una lesión puede afectar la piel u otros tejidos. La apariencia por sí sola no determina su gravedad.",
+      "fundamentals": [
+        "Cortes, golpes y quemaduras son ejemplos de lesiones.",
+        "La valoración profesional considera más que el aspecto externo."
+      ],
+      "sections": [
+        {
+          "title": "Describir con claridad",
+          "text": "En un ejercicio educativo se puede diferenciar el tipo de suceso, la zona afectada y lo que la persona comunica."
+        },
+        {
+          "title": "Límites del aprendizaje",
+          "text": "No explorar heridas ni aplicar sustancias improvisadas. Las técnicas de atención se aprenden con supervisión y protocolos vigentes."
+        }
+      ],
+      "example": "Un caso escrito describe una caída y dolor en una pierna. El estudiante identifica la necesidad de ayuda, sin afirmar que existe una fractura.",
+      "key_concepts": [
+        "Lesión",
+        "Observación",
+        "Valoración"
+      ],
+      "summary": "Describir una lesión y reconocer límites ayuda a solicitar atención adecuada.",
+      "reference_ids": [
+        "injuries",
+        "minsa_first"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_educacion_01",
+      "unit_id": "learn_educacion",
+      "order": 1,
+      "title": "Salud, enfermedad y prevención",
+      "objective": "Distinguir promoción de la salud y prevención.",
+      "introduction": "La salud se relaciona con el bienestar y con las condiciones en que vivimos, estudiamos y trabajamos.",
+      "fundamentals": [
+        "La promoción fortalece capacidades y entornos favorables.",
+        "La prevención busca reducir riesgos y evitar problemas de salud."
+      ],
+      "sections": [
+        {
+          "title": "Más allá de una decisión individual",
+          "text": "El acceso a agua, información y servicios influye en las oportunidades de cuidarse."
+        },
+        {
+          "title": "Aprender sin culpar",
+          "text": "La educación debe reconocer barreras reales. Escuchar a la comunidad permite plantear acciones viables."
+        }
+      ],
+      "example": "Una escuela puede informar sobre higiene y facilitar agua: el mensaje y el entorno se complementan.",
+      "key_concepts": [
+        "Bienestar",
+        "Promoción",
+        "Prevención"
+      ],
+      "summary": "Informar ayuda, pero las condiciones de vida también requieren atención.",
+      "reference_ids": [
+        "promotion",
+        "phc"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_educacion_02",
+      "unit_id": "learn_educacion",
+      "order": 2,
+      "title": "Hábitos de vida saludables",
+      "objective": "Reconocer acciones cotidianas que contribuyen al bienestar.",
+      "introduction": "Los hábitos se construyen en el tiempo y se adaptan a las posibilidades de cada persona.",
+      "fundamentals": [
+        "La actividad física incluye movimientos de la vida diaria.",
+        "Una alimentación variada contribuye a cubrir necesidades nutricionales."
+      ],
+      "sections": [
+        {
+          "title": "Movimiento cotidiano",
+          "text": "Caminar y otras actividades habituales implican movimiento. La actividad debe adaptarse a las capacidades y orientaciones profesionales cuando corresponda."
+        },
+        {
+          "title": "Decisiones sostenibles",
+          "text": "La variedad de alimentos y la moderación forman parte de una alimentación saludable. Pequeños cambios posibles favorecen la continuidad."
+        }
+      ],
+      "example": "Un grupo escolar identifica espacios seguros para caminar y opciones variadas de alimentos disponibles en su comunidad.",
+      "key_concepts": [
+        "Movimiento",
+        "Variedad",
+        "Continuidad"
+      ],
+      "summary": "Los hábitos se apoyan en decisiones posibles y entornos que las facilitan.",
+      "reference_ids": [
+        "activity",
+        "diet"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_educacion_03",
+      "unit_id": "learn_educacion",
+      "order": 3,
+      "title": "Comunicación y promoción de la salud",
+      "objective": "Elaborar un mensaje educativo claro y respetuoso.",
+      "introduction": "Comunicar en salud implica escuchar, comprender necesidades y facilitar decisiones informadas.",
+      "fundamentals": [
+        "El lenguaje sencillo facilita la comprensión.",
+        "La participación de las personas mejora la pertinencia del mensaje."
+      ],
+      "sections": [
+        {
+          "title": "Escuchar primero",
+          "text": "Pregunta qué conoce el grupo y qué dificultades encuentra. Evita asumir que todas las personas tienen las mismas condiciones."
+        },
+        {
+          "title": "Comprobar comprensión",
+          "text": "En una práctica educativa, invita a explicar el mensaje con palabras propias y aclara dudas sin juzgar."
+        }
+      ],
+      "example": "Para preparar un afiche sobre hábitos, el grupo pregunta primero qué información sería útil y revisa si el texto se entiende.",
+      "key_concepts": [
+        "Escucha",
+        "Participación",
+        "Claridad"
+      ],
+      "summary": "Un mensaje útil conecta información comprensible con necesidades reales.",
+      "reference_ids": [
+        "promotion"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_comunidad_01",
+      "unit_id": "learn_comunidad",
+      "order": 1,
+      "title": "Atención primaria en salud",
+      "objective": "Reconocer el enfoque integral de la atención primaria.",
+      "introduction": "La atención primaria considera a las personas y comunidades a lo largo de su vida.",
+      "fundamentals": [
+        "Integra promoción, prevención y atención de necesidades.",
+        "La participación comunitaria es parte de este enfoque."
+      ],
+      "sections": [
+        {
+          "title": "Cercanía y continuidad",
+          "text": "Los servicios próximos a la comunidad favorecen el contacto con el sistema de salud y la continuidad de la atención."
+        },
+        {
+          "title": "Acción compartida",
+          "text": "Salud, educación y otros sectores pueden colaborar para mejorar condiciones de vida. La atención primaria no se limita a una consulta."
+        }
+      ],
+      "example": "Una comunidad identifica dificultades de acceso y conversa con los servicios locales para proponer mejoras.",
+      "key_concepts": [
+        "Integralidad",
+        "Continuidad",
+        "Comunidad"
+      ],
+      "summary": "La atención primaria articula servicios y participación para responder a necesidades.",
+      "reference_ids": [
+        "phc"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_comunidad_02",
+      "unit_id": "learn_comunidad",
+      "order": 2,
+      "title": "Prevención y vigilancia epidemiológica",
+      "objective": "Comprender para qué se organiza información de salud pública.",
+      "introduction": "La vigilancia epidemiológica ayuda a conocer problemas de salud y orientar respuestas colectivas.",
+      "fundamentals": [
+        "Implica recoger, analizar e interpretar datos de manera continua.",
+        "Los resultados orientan decisiones y acciones sanitarias."
+      ],
+      "sections": [
+        {
+          "title": "De datos a decisiones",
+          "text": "La información debe ser oportuna y útil. Un dato aislado no basta para explicar una situación comunitaria."
+        },
+        {
+          "title": "Responsabilidad",
+          "text": "Los registros reales deben seguir normas de confidencialidad y los canales oficiales. El estudiante trabaja con ejemplos sin datos personales."
+        }
+      ],
+      "example": "Una tabla ficticia de clase muestra cambios en notificaciones semanales; sirve para formular preguntas, no para declarar un brote real.",
+      "key_concepts": [
+        "Datos",
+        "Vigilancia",
+        "Acción"
+      ],
+      "summary": "La vigilancia relaciona información organizada con decisiones de salud pública.",
+      "reference_ids": [
+        "surveillance"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_comunidad_03",
+      "unit_id": "learn_comunidad",
+      "order": 3,
+      "title": "Inmunizaciones y actividades comunitarias",
+      "objective": "Explicar la finalidad general de la vacunación y la participación comunitaria.",
+      "introduction": "La vacunación es una medida preventiva que contribuye a proteger frente a enfermedades específicas.",
+      "fundamentals": [
+        "Las vacunas preparan las defensas del organismo.",
+        "Las indicaciones y esquemas se consultan en los servicios y programas oficiales."
+      ],
+      "sections": [
+        {
+          "title": "Información confiable",
+          "text": "Las dudas deben resolverse con fuentes sanitarias y personal capacitado. No se deben inventar esquemas ni recomendaciones individuales."
+        },
+        {
+          "title": "Participación",
+          "text": "Las actividades comunitarias pueden facilitar información y acceso a servicios, respetando decisiones y necesidades de las personas."
+        }
+      ],
+      "example": "Un grupo prepara un directorio de establecimientos oficiales donde consultar sobre vacunación; no indica qué vacuna debe recibir cada persona.",
+      "key_concepts": [
+        "Vacunación",
+        "Prevención",
+        "Fuentes oficiales"
+      ],
+      "summary": "Aprender el propósito de las vacunas es distinto de decidir una indicación clínica.",
+      "reference_ids": [
+        "vaccines"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_bioseguridad_01",
+      "unit_id": "learn_bioseguridad",
+      "order": 1,
+      "title": "Principios de bioseguridad e higiene de manos",
+      "objective": "Reconocer la higiene de manos como medida esencial.",
+      "introduction": "La bioseguridad reúne medidas para reducir la exposición a riesgos durante la atención.",
+      "fundamentals": [
+        "Las precauciones estándar se aplican al cuidado de todas las personas.",
+        "Los guantes no sustituyen la higiene de manos."
+      ],
+      "sections": [
+        {
+          "title": "Una medida central",
+          "text": "Las manos pueden transportar microorganismos. La higiene de manos es una parte fundamental de la prevención de infecciones."
+        },
+        {
+          "title": "Aprendizaje práctico",
+          "text": "La selección de productos, momentos y técnica se aprende con protocolos vigentes y demostración supervisada. Esta lección no certifica competencia práctica."
+        }
+      ],
+      "example": "En clase se revisa por qué usar guantes no elimina la necesidad de higiene antes y después de su uso según el protocolo.",
+      "key_concepts": [
+        "Precauciones",
+        "Higiene",
+        "Prevención"
+      ],
+      "summary": "La prevención combina hábitos seguros, formación y condiciones adecuadas.",
+      "reference_ids": [
+        "precautions",
+        "hands"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_bioseguridad_02",
+      "unit_id": "learn_bioseguridad",
+      "order": 2,
+      "title": "Equipos de protección personal",
+      "objective": "Reconocer la finalidad general del equipo de protección personal.",
+      "introduction": "El equipo de protección personal crea barreras frente a determinadas exposiciones durante el trabajo sanitario.",
+      "fundamentals": [
+        "Puede incluir guantes, protección ocular, mascarillas y batas.",
+        "La selección depende del riesgo y del tipo de contacto previsto."
+      ],
+      "sections": [
+        {
+          "title": "Protección según la tarea",
+          "text": "Un equipo no sirve para todas las situaciones. La elección debe seguir la evaluación del riesgo y las indicaciones institucionales."
+        },
+        {
+          "title": "Parte de un conjunto",
+          "text": "El equipo complementa la higiene y las medidas del entorno. Su colocación y retiro requieren entrenamiento, no improvisación."
+        }
+      ],
+      "example": "Un ejercicio compara riesgos de salpicadura y contacto; se identifica que la protección debe corresponder a la tarea.",
+      "key_concepts": [
+        "Barrera",
+        "Riesgo",
+        "Capacitación"
+      ],
+      "summary": "El equipo protege cuando se selecciona y utiliza correctamente dentro de un conjunto de medidas.",
+      "reference_ids": [
+        "ppe"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_bioseguridad_03",
+      "unit_id": "learn_bioseguridad",
+      "order": 3,
+      "title": "Residuos sanitarios, limpieza y desinfección",
+      "objective": "Distinguir riesgos de residuos y medidas generales del entorno.",
+      "introduction": "Los establecimientos sanitarios generan residuos de características diferentes. Algunos pueden causar daño a personas y al ambiente.",
+      "fundamentals": [
+        "Existen residuos comunes y residuos peligrosos, incluidos los infecciosos y punzocortantes.",
+        "Su separación y manejo deben seguir normas institucionales vigentes."
+      ],
+      "sections": [
+        {
+          "title": "Entorno seguro",
+          "text": "La limpieza retira suciedad y parte de los microorganismos. La desinfección actúa sobre microorganismos que permanecen en superficies. Los productos y procedimientos se usan según protocolos, sin mezclas improvisadas."
+        },
+        {
+          "title": "Reconocer límites",
+          "text": "No manipules residuos desconocidos ni objetos punzocortantes. La gestión requiere formación y recipientes adecuados; los colores se consultan en la norma local."
+        }
+      ],
+      "example": "Un esquema educativo diferencia residuos comunes y peligrosos sin usar materiales clínicos reales.",
+      "key_concepts": [
+        "Residuos",
+        "Limpieza",
+        "Desinfección"
+      ],
+      "summary": "Clasificar riesgos y seguir protocolos protege a trabajadores, comunidad y ambiente.",
+      "reference_ids": [
+        "waste",
+        "precautions",
+        "cdc_clean"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_cuidados_01",
+      "unit_id": "learn_cuidados",
+      "order": 1,
+      "title": "Comunicación, dignidad y bienestar",
+      "objective": "Reconocer derechos y actitudes de trato respetuoso.",
+      "introduction": "La persona que recibe atención conserva su dignidad, preferencias y derecho a comprender lo que ocurre.",
+      "fundamentals": [
+        "El respeto incluye privacidad y ausencia de discriminación.",
+        "La información comprensible favorece la participación."
+      ],
+      "sections": [
+        {
+          "title": "Escucha y explicación",
+          "text": "Presentarse, escuchar y explicar con claridad favorece una relación de confianza. Las dudas merecen una respuesta respetuosa."
+        },
+        {
+          "title": "Privacidad",
+          "text": "La información personal no debe comentarse fuera del contexto autorizado. Los ejemplos educativos deben evitar datos identificables."
+        }
+      ],
+      "example": "En una dramatización, el estudiante pregunta cómo prefiere ser llamada la persona y escucha una preocupación sin interrumpir.",
+      "key_concepts": [
+        "Dignidad",
+        "Privacidad",
+        "Participación"
+      ],
+      "summary": "El cuidado comienza por reconocer a la persona y respetar sus derechos.",
+      "reference_ids": [
+        "rights"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_cuidados_02",
+      "unit_id": "learn_cuidados",
+      "order": 2,
+      "title": "Higiene y confort del paciente",
+      "objective": "Relacionar comodidad, preferencias y seguridad en el cuidado.",
+      "introduction": "La higiene y el confort deben considerar necesidades, autonomía y privacidad. Cada persona puede requerir apoyos diferentes.",
+      "fundamentals": [
+        "La persona debe participar en las decisiones que le afectan.",
+        "Las medidas de cuidado necesitan condiciones seguras."
+      ],
+      "sections": [
+        {
+          "title": "Observar y escuchar",
+          "text": "Preguntar por incomodidad y preferencias permite reconocer necesidades. La ayuda debe ajustarse a la capacidad de la persona y al plan de cuidado."
+        },
+        {
+          "title": "Cuidado supervisado",
+          "text": "Las técnicas de higiene de una persona dependiente requieren enseñanza práctica y supervisión. No se deben improvisar procedimientos a partir de esta lectura."
+        }
+      ],
+      "example": "Un caso de clase propone preguntar si la persona desea ajustar el ambiente para descansar, respetando las normas del servicio.",
+      "key_concepts": [
+        "Confort",
+        "Autonomía",
+        "Cuidado seguro"
+      ],
+      "summary": "El bienestar combina escucha, privacidad y acciones acordes al plan de cuidado.",
+      "reference_ids": [
+        "rights",
+        "safety"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_cuidados_03",
+      "unit_id": "learn_cuidados",
+      "order": 3,
+      "title": "Movilidad y seguridad del paciente",
+      "objective": "Reconocer riesgos generales de caída y la necesidad de apoyo adecuado.",
+      "introduction": "La movilidad ayuda a participar en la vida diaria, pero algunas personas necesitan asistencia segura.",
+      "fundamentals": [
+        "Las caídas pueden relacionarse con factores personales y del entorno.",
+        "Los obstáculos y superficies inseguras requieren atención."
+      ],
+      "sections": [
+        {
+          "title": "Reconocer el entorno",
+          "text": "Observar iluminación, espacio de paso y objetos fuera de lugar permite identificar riesgos generales."
+        },
+        {
+          "title": "No improvisar traslados",
+          "text": "Levantar o transferir a una persona requiere valoración, formación y recursos adecuados. Pedir ayuda protege tanto a la persona como a quien la asiste."
+        }
+      ],
+      "example": "En un plano ficticio de una habitación, el grupo identifica un objeto que obstruye el paso y propone avisar al responsable.",
+      "key_concepts": [
+        "Movilidad",
+        "Entorno",
+        "Prevención de caídas"
+      ],
+      "summary": "Reconocer riesgos no equivale a dominar técnicas de movilización.",
+      "reference_ids": [
+        "falls",
+        "safety"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_signos_01",
+      "unit_id": "learn_signos",
+      "order": 1,
+      "title": "Temperatura y frecuencia cardíaca",
+      "objective": "Distinguir temperatura corporal y frecuencia cardíaca.",
+      "introduction": "Los signos vitales aportan información sobre funciones del cuerpo. Deben considerarse junto con el contexto de la persona.",
+      "fundamentals": [
+        "La temperatura expresa el estado térmico corporal.",
+        "La frecuencia cardíaca indica cuántas veces late el corazón por minuto."
+      ],
+      "sections": [
+        {
+          "title": "Medidas diferentes",
+          "text": "La temperatura suele registrarse en grados Celsius; la frecuencia cardíaca, en latidos por minuto. Anotar la unidad evita confusiones."
+        },
+        {
+          "title": "Contexto y límites",
+          "text": "Edad, actividad y estado de salud pueden influir en los valores. Aprender los nombres no permite interpretar una medición aislada."
+        }
+      ],
+      "example": "En una ficha vacía de clase, el grupo asigna la unidad correcta a cada campo, sin registrar valores de pacientes.",
+      "key_concepts": [
+        "Temperatura",
+        "Frecuencia cardíaca",
+        "Unidad"
+      ],
+      "summary": "Cada signo describe una función distinta; el registro necesita precisión y contexto.",
+      "reference_ids": [
+        "vitals",
+        "nci_cardio"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_signos_02",
+      "unit_id": "learn_signos",
+      "order": 2,
+      "title": "Frecuencia respiratoria y presión arterial",
+      "objective": "Reconocer qué describen la respiración y la presión arterial.",
+      "introduction": "Respirar y circular sangre son procesos relacionados, pero sus mediciones representan aspectos diferentes.",
+      "fundamentals": [
+        "La frecuencia respiratoria se expresa en respiraciones por minuto.",
+        "La presión arterial describe la presión de la sangre sobre las paredes arteriales."
+      ],
+      "sections": [
+        {
+          "title": "Registrar sin confundir",
+          "text": "La presión arterial se expresa habitualmente en milímetros de mercurio y contiene dos cifras. No es equivalente a la frecuencia cardíaca."
+        },
+        {
+          "title": "Interpretación responsable",
+          "text": "La técnica y el contexto influyen en el resultado. Los equipos, la medición y su interpretación requieren formación supervisada."
+        }
+      ],
+      "example": "Un ejercicio compara los nombres de campos de un registro y diferencia respiraciones, latidos y presión, sin clasificar pacientes.",
+      "key_concepts": [
+        "Respiración",
+        "Presión arterial",
+        "Registro"
+      ],
+      "summary": "Distinguir las variables y sus unidades es un primer paso para aprender a registrar.",
+      "reference_ids": [
+        "vitals"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_signos_03",
+      "unit_id": "learn_signos",
+      "order": 3,
+      "title": "Saturación de oxígeno y registro de resultados",
+      "objective": "Reconocer qué estima un pulsioxímetro y los límites de una lectura.",
+      "introduction": "La pulsioximetría estima el nivel de oxígeno en la sangre mediante un dispositivo; no reemplaza una evaluación profesional.",
+      "fundamentals": [
+        "La saturación periférica se expresa como porcentaje y suele abreviarse SpO₂.",
+        "Una lectura puede verse afectada por condiciones de medición."
+      ],
+      "sections": [
+        {
+          "title": "Comprender el límite",
+          "text": "El movimiento y otras condiciones pueden afectar la precisión. Un número aislado no confirma ni descarta un problema de salud."
+        },
+        {
+          "title": "Registrar con contexto",
+          "text": "Un registro educativo distingue valor, unidad, fecha, hora y condiciones de medición. La aplicación no recoge mediciones ni datos clínicos personales."
+        }
+      ],
+      "example": "Un formulario ficticio deja casillas para hora y observaciones. Se analiza por qué faltaría información si solo se anotara un número.",
+      "key_concepts": [
+        "SpO₂",
+        "Estimación",
+        "Contexto"
+      ],
+      "summary": "Medir, registrar e interpretar son tareas diferentes; la interpretación corresponde al personal capacitado.",
+      "reference_ids": [
+        "oximetry"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_nutricion_01",
+      "unit_id": "learn_nutricion",
+      "order": 1,
+      "title": "Nutrientes y grupos alimenticios",
+      "objective": "Reconocer tipos generales de nutrientes y la utilidad de la variedad.",
+      "introduction": "Los alimentos aportan energía y sustancias que el organismo utiliza para funcionar y mantenerse.",
+      "fundamentals": [
+        "Carbohidratos, proteínas y grasas son nutrientes.",
+        "Vitaminas y minerales cumplen funciones necesarias aunque se necesitan en cantidades diferentes."
+      ],
+      "sections": [
+        {
+          "title": "Funciones complementarias",
+          "text": "Los nutrientes participan en el aporte energético, la formación de estructuras y la regulación de procesos. Ningún alimento explica por sí solo toda la alimentación."
+        },
+        {
+          "title": "Agrupar para aprender",
+          "text": "Los grupos alimenticios ayudan a organizar opciones. La diversidad facilita obtener distintos nutrientes; las necesidades varían entre personas."
+        }
+      ],
+      "example": "Un ejercicio reúne alimentos habituales de diferentes grupos y describe su variedad sin calcular una dieta individual.",
+      "key_concepts": [
+        "Nutriente",
+        "Energía",
+        "Diversidad"
+      ],
+      "summary": "La variedad alimentaria ayuda a reunir nutrientes con funciones complementarias.",
+      "reference_ids": [
+        "nutrition",
+        "diet"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_nutricion_02",
+      "unit_id": "learn_nutricion",
+      "order": 2,
+      "title": "Alimentación equilibrada e hidratación",
+      "objective": "Reconocer variedad, equilibrio y agua segura como temas de educación alimentaria.",
+      "introduction": "La alimentación saludable debe considerar disponibilidad, costumbres y necesidades. Las guías peruanas sirven de referencia poblacional.",
+      "fundamentals": [
+        "El equilibrio requiere variedad y moderación.",
+        "La hidratación forma parte del cuidado cotidiano; no existe una indicación única válida para todas las situaciones clínicas."
+      ],
+      "sections": [
+        {
+          "title": "Opciones posibles",
+          "text": "Elegir alimentos variados y reconocer las condiciones de preparación ayuda a pensar en una alimentación saludable dentro del contexto local."
+        },
+        {
+          "title": "Orientación individual",
+          "text": "Las necesidades de líquidos o alimentos pueden cambiar por condiciones de salud. Cualquier restricción o cantidad especial debe consultarse con profesionales."
+        }
+      ],
+      "example": "El grupo diseña un mensaje que invita a conocer las guías oficiales y a evitar recomendaciones universales para pacientes.",
+      "key_concepts": [
+        "Equilibrio",
+        "Agua segura",
+        "Contexto"
+      ],
+      "summary": "La educación alimentaria orienta decisiones generales y respeta necesidades individuales.",
+      "reference_ids": [
+        "diet",
+        "ins_food"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_nutricion_03",
+      "unit_id": "learn_nutricion",
+      "order": 3,
+      "title": "Introducción a las dietas hospitalarias",
+      "objective": "Comprender por qué la alimentación en un establecimiento puede adaptarse.",
+      "introduction": "Durante la atención, algunas personas requieren cambios en su alimentación según valoración y plan profesional.",
+      "fundamentals": [
+        "Una dieta hospitalaria responde a necesidades individuales.",
+        "No debe asignarse una dieta solo por el nombre de una enfermedad."
+      ],
+      "sections": [
+        {
+          "title": "Adaptaciones",
+          "text": "La alimentación puede necesitar ajustes de composición o consistencia. Si una persona no logra nutrirse por alimentación habitual, el equipo debe valorar alternativas."
+        },
+        {
+          "title": "Responsabilidad del estudiante",
+          "text": "El estudiante aprende a reconocer indicaciones y comunicar dudas bajo supervisión. Esta lección no enseña a prescribir dietas ni a realizar procedimientos de soporte nutricional."
+        }
+      ],
+      "example": "En un caso ficticio, el estudiante identifica que debe consultar la indicación vigente antes de ofrecer alimentos.",
+      "key_concepts": [
+        "Plan alimentario",
+        "Valoración",
+        "Supervisión"
+      ],
+      "summary": "La alimentación hospitalaria forma parte del cuidado individual y requiere indicación profesional.",
+      "reference_ids": [
+        "support",
+        "safety"
+      ],
+      "validation_status": "sources_consulted_pending_review",
+      "visual_asset": null
+    }
+  ]
+}

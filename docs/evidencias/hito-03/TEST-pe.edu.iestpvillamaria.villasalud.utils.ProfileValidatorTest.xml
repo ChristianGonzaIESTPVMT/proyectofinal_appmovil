@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-01T12:23:00.271Z" hostname="DESKTOP-2U3S037" time="0.018">
+  <properties/>
+  <testcase name="rejectsUnpairedSurrogates" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.005"/>
+  <testcase name="rejectsThirtyOneCodePoints" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.001"/>
+  <testcase name="preservesAccentsAndPunctuation" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.001"/>
+  <testcase name="permitsThirtyCodePointsAfterNormalization" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.0"/>
+  <testcase name="normalizesUnicodeSpacesAndTabs" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.001"/>
+  <testcase name="countsSupplementaryCharactersOnce" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.005"/>
+  <testcase name="normalizesLeadingTrailingAndRepeatedSpaces" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.001"/>
+  <testcase name="rejectsInvisibleFormatting" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.001"/>
+  <testcase name="rejectsControlCharacters" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.0"/>
+  <testcase name="emptyNameIsOptional" classname="pe.edu.iestpvillamaria.villasalud.utils.ProfileValidatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

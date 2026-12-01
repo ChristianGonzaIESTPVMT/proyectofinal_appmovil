@@ -1,0 +1,165 @@
+{
+  "tests": [
+    {
+      "name": "referentialStatusAndEmptyGalleryAreExplicit",
+      "failure": null
+    },
+    {
+      "name": "loadsExactInstitutionAndModuleTotals",
+      "failure": null
+    },
+    {
+      "name": "semesterDistributionMatchesProvidedItinerary",
+      "failure": null
+    },
+    {
+      "name": "rejectsMalformedJsonBrokenRelationshipsAndUnsupportedVersions",
+      "failure": null
+    },
+    {
+      "name": "rejectsMalformedAssetsMissingFieldsAndFutureVersions",
+      "failure": null
+    },
+    {
+      "name": "loadsAllRealAssetsAndValidReferencesWithoutNetwork",
+      "failure": null
+    },
+    {
+      "name": "reopenedRepositoryKeepsLastVisitAndNameChangesKeepProgress",
+      "failure": null
+    },
+    {
+      "name": "completingAllLessonsProducesOneHundredPercentAndEightCompleteUnits",
+      "failure": null
+    },
+    {
+      "name": "migratesVersionOneWithoutChangingExistingProfileOrSeedingProgress",
+      "failure": null
+    },
+    {
+      "name": "guestCompletionIsIdempotentAndPreservesOriginalCompletionDate",
+      "failure": null
+    },
+    {
+      "name": "browsingDoesNotCreateProfileAndInvalidIdsNeverWrite",
+      "failure": null
+    },
+    {
+      "name": "persistsAcrossHelperAndRepositoryReopening",
+      "failure": null
+    },
+    {
+      "name": "readingAsGuestDoesNotInsertProfile",
+      "failure": null
+    },
+    {
+      "name": "versionAndOnlyNecessaryTableAreCreated",
+      "failure": null
+    },
+    {
+      "name": "sqlConstraintRejectsSecondProfile",
+      "failure": null
+    },
+    {
+      "name": "clearingNameKeepsSameProfile",
+      "failure": null
+    },
+    {
+      "name": "editingPreservesIdentityAndDoesNotDuplicate",
+      "failure": null
+    },
+    {
+      "name": "rejectsInvalidNameWithoutOverwriting",
+      "failure": null
+    },
+    {
+      "name": "captureRealHitoTwoScreens",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "routeSpinnerCoversSixSemestersAndRetainsSelectionOnRecreation",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "invalidUnitIdsHaveRecoverableState",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "invalidModuleAndSemesterExtrasDoNotCrash",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "browsingPreservesExistingProfileIdentityNameAndCreationTime",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "allTwentyFourUnitSheetsOpenFromTheirModuleListsWithoutProfile",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "careerShowsEmptyGalleryAndAllowsLearningAsGuest",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "validCurriculumLinkOpensLearnAndBackReturnsToOriginalSheet",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "previousNextReuseLessonAndRecreationKeepsCurrentIdentifier",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "homeAndLearnResumeTheLastActuallyVisitedLessonAfterRelaunch",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "eightUnitsAndAllTwentyFourLessonsOpenThroughTheirListsAsGuest",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "invalidLessonAndUnitIdsAreRecoverableAndDoNotCreateProfile",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "completesConfirmsContinuesAndUpdatesUnitWithRealPercentage",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "detailTabSelectionClearsDetailAndKeepsCorrectRoute",
+      "failure": "androidx.test.espresso.base.RootViewPicker$RootViewWithoutFocusException: Waited for the root of the view hierarchy to have window focus and not request layout for 10 seconds. If you specified a non default root matcher, it may be picking a root that never takes focus. Root:\nRoot"
+    },
+    {
+      "name": "captureRealHitoOneScreens",
+      "failure": null
+    },
+    {
+      "name": "profileIsOptionalAndCanBeSkippedWithoutCreatingRecord",
+      "failure": null
+    },
+    {
+      "name": "learningRouteReachesAllEducationalModulesAsGuest",
+      "failure": null
+    },
+    {
+      "name": "savesEditsAndRestoresNameAfterActivityRelaunch",
+      "failure": null
+    },
+    {
+      "name": "profileValidationPreventsOversizedName",
+      "failure": null
+    },
+    {
+      "name": "discoveryRouteReachesItsModulesWithoutProfile",
+      "failure": null
+    },
+    {
+      "name": "switchesRoutesAndReturnsHomeWithoutAccumulatingScreens",
+      "failure": null
+    },
+    {
+      "name": "profileDraftSurvivesActivityRecreation",
+      "failure": null
+    }
+  ],
+  "reason": "System UI ANR interceptó el foco; captura conservada. Requiere repetir suite completa."
+}

@@ -6,13 +6,13 @@ sobre cuidados básicos. Orientado a conocer Enfermería Técnica y aprender de 
 
 ## Estado
 
-H1 y H2 implementados y verificados. Nuestra carrera reúne la presentación,
+H1 y H2 completados; implementación de H3 guardada con verificación de dispositivo pendiente. Nuestra carrera reúne la presentación,
 perfil formativo, itinerario, galería vacía y contacto. El catálogo permite explorar
 3 módulos profesionales, 24 fichas y una ruta de 6 semestres con ListView, ArrayAdapter
 y Spinner. Los contenidos principales están en JSON local y no requieren perfil ni red.
-Los módulos educativos de H3 a H7 continúan pendientes; no hay avances simulados.
+Aprende ofrece 8 unidades y 24 microlecciones referenciales con fuentes, navegación reutilizable y avance SQLite para invitados. H4, H5, H6 y el sistema completo de H7 siguen pendientes. No hay notas ni insignias simuladas.
 
-Informes: [Hito 1](docs/HITO_01.md) y [Hito 2](docs/HITO_02.md).
+Informes: [Hito 1](docs/HITO_01.md), [Hito 2](docs/HITO_02.md) y [Hito 3](docs/HITO_03.md).
 El itinerario proporcionado tiene vigencia curricular pendiente de confirmación;
 las introducciones y temas son referenciales y requieren revisión docente.
 
@@ -71,7 +71,7 @@ retire el APK de prueba, ejecutar también:
 
 Se generan en `app/build/outputs/connected_android_test_additional_output/`.
 El argumento de directorio está contemplado en el [código de AGP](https://android.googlesource.com/platform/tools/base/+/a5224ac8641e57c4c241a965038215f03f0e19fd/build-system/gradle-core/src/main/java/com/android/build/gradle/internal/testing/AndroidTestEngineConfigurer.kt).
-Las evidencias de esta entrega se conservan en `docs/evidencias/hito-01`.
+Las evidencias se conservan por hito en `docs/evidencias/hito-01`, `hito-02` y `hito-03`.
 
 La selección del almacén de confianza es una opción local de ejecución; no cambia certificados, dependencias ni versiones.
 No introducir opciones que ignoren la validación TLS.
@@ -79,12 +79,12 @@ No introducir opciones que ignoren la validación TLS.
 ## Organización y documentación
 
 - `ui`: Activities por módulo y estructura común XML; navegación con Intents.
-- `database`: esquema SQL versión 1 y SQLiteOpenHelper.
-- `data`: perfil SQLite y lectura de los tres JSON locales; `models`: perfil y catálogo Java.
+- `database`: esquema SQL versión 2 (migración aditiva desde v1) y SQLiteOpenHelper.
+- `data`: perfil y progreso de lecturas SQLite; lectura de cinco JSON locales; `models`: perfil, catálogos y progreso Java.
 - `adapters`: ArrayAdapter para módulos profesionales y unidades; `utils`: validación del perfil.
 - `res`: textos, colores, dimensiones, estilos, temas, layouts y vectores locales.
 - `assets/content`: institutional_info.json, professional_modules.json y curriculum_units.json.
-  Son datos informativos de H2; las lecciones de Aprende siguen pendientes de H3.
+  Más `learning_units.json` y `learning_lessons.json` con referencias y estado de revisión explícito.
 - [Requerimientos](docs/REQUERIMIENTOS.md), [identidad visual](docs/IDENTIDAD_VISUAL.md),
   [plan de desarrollo](docs/PLAN_DESARROLLO.md), [plan multimedia](docs/RECURSOS_MULTIMEDIA.md)
   e [instrucciones para agentes](AGENTS.md).

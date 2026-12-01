@@ -114,6 +114,14 @@
             android:text="@string/curriculum_validity"
             android:textAppearance="@style/Text.Villa.Caption"
             android:layout_marginTop="@dimen/space_sm"/>
+        <LinearLayout android:id="@+id/curriculum_learning_links"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:visibility="gone"
+            android:layout_marginTop="@dimen/space_xl">
+            <TextView android:id="@+id/curriculum_learning_heading"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/learning_related" android:textAppearance="@style/Text.Villa.Section"/>
+        </LinearLayout>
         <androidx.appcompat.widget.AppCompatButton
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

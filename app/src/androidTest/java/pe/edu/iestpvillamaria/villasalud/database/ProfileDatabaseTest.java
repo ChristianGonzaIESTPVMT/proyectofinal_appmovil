@@ -93,7 +93,7 @@ public class ProfileDatabaseTest {
             assertEquals(DatabaseSchema.DATABASE_VERSION, database.getVersion());
             try (Cursor cursor = database.rawQuery("SELECT name FROM sqlite_master WHERE type = 'table' "
                     + "AND name NOT LIKE 'android_%' AND name NOT LIKE 'sqlite_%'", null)) {
-                assertEquals(1, cursor.getCount());
+                assertEquals(2, cursor.getCount());
                 assertTrue(cursor.moveToFirst());
                 assertEquals(DatabaseSchema.PROFILE_TABLE, cursor.getString(0));
             }

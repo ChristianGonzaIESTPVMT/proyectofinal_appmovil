@@ -1,0 +1,128 @@
+{
+  "content_version": 1,
+  "units": [
+    {
+      "id": "learn_anatomia",
+      "number": 1,
+      "title": "Anatomía y fisiología básica",
+      "introduction": "Reconoce cómo se organiza el cuerpo y cómo colaboran sus partes. Una base para comprender el cuidado, sin interpretar síntomas.",
+      "objectives": [
+        "Distinguir estructura y función.",
+        "Reconocer niveles de organización y sistemas."
+      ],
+      "curriculum_ids": [
+        "ud_anatomia_funcional"
+      ],
+      "icon": "body",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_auxilios",
+      "number": 2,
+      "title": "Primeros auxilios",
+      "introduction": "Introduce la ayuda inicial y la solicitud oportuna de atención profesional. No enseña maniobras que requieren entrenamiento supervisado.",
+      "objectives": [
+        "Reconocer los límites de la ayuda inicial.",
+        "Comunicar una emergencia con información clara."
+      ],
+      "curriculum_ids": [
+        "ud_primeros_auxilios"
+      ],
+      "icon": "aid",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_educacion",
+      "number": 3,
+      "title": "Educación para la salud",
+      "introduction": "Explora prevención, hábitos y comunicación respetuosa. La salud también depende de las condiciones de vida.",
+      "objectives": [
+        "Diferenciar promoción y prevención.",
+        "Proponer mensajes comprensibles y respetuosos."
+      ],
+      "curriculum_ids": [
+        "ud_educacion_salud"
+      ],
+      "icon": "education",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_comunidad",
+      "number": 4,
+      "title": "Salud pública y comunitaria",
+      "introduction": "Relaciona el cuidado individual con acciones colectivas, servicios cercanos y participación comunitaria.",
+      "objectives": [
+        "Reconocer el enfoque de atención primaria.",
+        "Comprender vigilancia e inmunización de manera introductoria."
+      ],
+      "curriculum_ids": [
+        "ud_actividades_salud_publica",
+        "ud_actividades_salud_comunitaria",
+        "ud_actividades_epidemiologia",
+        "ud_asistencia_inmunizaciones"
+      ],
+      "icon": "community",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_bioseguridad",
+      "number": 5,
+      "title": "Bioseguridad",
+      "introduction": "Presenta medidas generales para reducir riesgos en el cuidado. Las técnicas y protocolos requieren práctica y supervisión.",
+      "objectives": [
+        "Relacionar higiene y prevención de infecciones.",
+        "Distinguir protección personal y gestión segura del entorno."
+      ],
+      "curriculum_ids": [
+        "ud_bioseguridad"
+      ],
+      "icon": "shield",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_cuidados",
+      "number": 6,
+      "title": "Cuidados básicos del paciente",
+      "introduction": "Introduce el cuidado respetuoso, la comodidad y la seguridad. No sustituye la asistencia ni las prácticas supervisadas.",
+      "objectives": [
+        "Reconocer dignidad, privacidad y participación.",
+        "Identificar necesidades de confort y riesgos del entorno."
+      ],
+      "curriculum_ids": [
+        "ud_asistencia_basica_hospitalaria"
+      ],
+      "icon": "care",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_signos",
+      "number": 7,
+      "title": "Signos vitales",
+      "introduction": "Conoce qué describen las mediciones básicas y por qué deben registrarse con contexto. No interpreta resultados individuales.",
+      "objectives": [
+        "Identificar los signos vitales y sus unidades.",
+        "Diferenciar medición, registro e interpretación profesional."
+      ],
+      "curriculum_ids": [
+        "ud_asistencia_basica_hospitalaria"
+      ],
+      "icon": "vitals",
+      "visual_asset": null
+    },
+    {
+      "id": "learn_nutricion",
+      "number": 8,
+      "title": "Nutrición y dietas",
+      "introduction": "Introduce nutrientes, variedad alimentaria y adaptación de la alimentación en el cuidado. No ofrece dietas personalizadas.",
+      "objectives": [
+        "Reconocer funciones generales de los nutrientes.",
+        "Distinguir alimentación cotidiana y dieta indicada profesionalmente."
+      ],
+      "curriculum_ids": [
+        "ud_nutricion_dietas"
+      ],
+      "icon": "nutrition",
+      "visual_asset": null
+    }
+  ]
+}

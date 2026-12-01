@@ -35,6 +35,8 @@
         <activity android:name=".ui.competencias.ModuloProfesionalActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
         <activity android:name=".ui.competencias.FichaUnidadActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
         <activity android:name=".ui.competencias.RutaFormativaActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.aprende.UnidadAprendizajeActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.aprende.LeccionActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

@@ -19,13 +19,16 @@ public final class VillaSaludDbHelper extends SQLiteOpenHelper {
     @Override
     public void onCreate(SQLiteDatabase database) {
         database.execSQL(DatabaseSchema.CREATE_PROFILE);
+        database.execSQL(DatabaseSchema.CREATE_PROGRESS);
     }
 
     @Override
     public void onUpgrade(SQLiteDatabase database, int oldVersion, int newVersion) {
-        // La primera versión no tiene migraciones. Al subir DATABASE_VERSION, añadir aquí
-        // ALTER TABLE / CREATE TABLE por versión y su prueba de conservación de datos.
-        // Nunca borrar ni recrear el perfil o el futuro progreso del usuario.
+        // Migración 1 → 2: solo añade la tabla de Aprende. No modifica ni borra el perfil.
+        if (oldVersion == 1 && newVersion == 2) {
+            database.execSQL(DatabaseSchema.CREATE_PROGRESS);
+            return;
+        }
         throw new IllegalStateException("Falta una migración aditiva para esta versión");
     }
 }

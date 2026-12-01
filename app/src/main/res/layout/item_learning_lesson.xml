@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:minHeight="@dimen/button_height" android:background="@drawable/bg_card" android:foreground="?attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space_lg">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_number" android:textAppearance="@style/Text.Villa.Eyebrow" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_title" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_state" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_lg"/>
+</LinearLayout>

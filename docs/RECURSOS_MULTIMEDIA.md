@@ -57,3 +57,18 @@ en docs/fuentes. Son documentos de referencia, no fotografías de galería ni cl
 La meta 60/12 y las categorías proceden del encargo H2 del usuario. Las tomas concretas,
 los permisos y las licencias de Poppins/Inter siguen pendientes. No se atribuye una
 licencia de reutilización a las imágenes de la página institucional.
+
+## Recursos de Aprende — H3
+
+Se integraron siete símbolos VectorDrawable originales (cuerpo genérico, auxilios, comunidad,
+escudo, cuidado, signos y nutrición); educación reutiliza el libro de H1. No tienen origen
+fotográfico ni representan anatomía clínica. Los iconos se resuelven por una lista cerrada.
+Cada unidad y lección reserva `visual_asset: null` en JSON. El cargador exige ese estado
+hasta que exista un recurso revisado y se documente su integración. Para incorporar una
+imagen, registrar autor, licencia, permiso si procede, texto alternativo y revisión
+académica/sanitaria, y añadir una ruta local permitida al cargador y layout.
+
+Pendientes: ilustración principal revisada para cada una de las ocho unidades; diagramas
+opcionales de organización corporal y conceptos de signos vitales; material de higiene
+aprobado. No son necesarios para usar las 24 lecciones. No se descargaron fotos ni se
+presentan imágenes generadas como institucionales.

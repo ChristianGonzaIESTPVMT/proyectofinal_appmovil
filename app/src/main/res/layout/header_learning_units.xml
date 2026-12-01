@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@+id/learning_header" xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <include layout="@layout/include_back"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/screen_heading" android:text="@string/learning_catalog" android:textAppearance="@style/Text.Villa.Title" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_scope" android:textAppearance="@style/Text.Villa.Secondary" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_progress" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_lg"/>
+    <ProgressBar android:id="@+id/learning_bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="@dimen/space_sm" android:layout_marginTop="@dimen/space_sm" android:max="100" android:progressTint="@color/brand_deep_teal" android:importantForAccessibility="no"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_validation" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_choose" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+</LinearLayout>

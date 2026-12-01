@@ -1,0 +1,195 @@
+{
+  "consulted_on": "2026-12-01",
+  "validation_status": "sources_consulted_pending_review",
+  "references": [
+    {
+      "id": "nci_body",
+      "title": "Introduction to the Human Body",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/body/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nci_functions",
+      "title": "Body Functions & Life Process",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nci_cardio",
+      "title": "Introduction to the Cardiovascular System",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "minsa_first",
+      "title": "Antes de auxiliar a una persona herida se debe contactar al personal de salud especializado",
+      "organization": "MINSA",
+      "url": "https://www.gob.pe/institucion/minsa/noticias/14064-minsa-antes-de-auxiliar-a-una-persona-herida-se-debe-contactar-al-personal-de-salud-especializado",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "samu",
+      "title": "Solicitar atención médica en caso de emergencia - SAMU",
+      "organization": "MINSA",
+      "url": "https://www.gob.pe/1013-solicitar-atencion-medida-en-caso-de-emergencia.samu",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "injuries",
+      "title": "Wounds and Injuries",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/woundsandinjuries.html",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "promotion",
+      "title": "Health promotion",
+      "organization": "OMS",
+      "url": "https://www.who.int/health-topics/health-promotion",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "activity",
+      "title": "Physical activity",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "diet",
+      "title": "Healthy diet",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "phc",
+      "title": "Primary health care",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/primary-health-care",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "surveillance",
+      "title": "Vigilancia de las enfermedades prevenibles mediante vacunación",
+      "organization": "OPS",
+      "url": "https://www.paho.org/es/temas/inmunizacion/caja-herramientas-inmunizacion/caja-herramientas-inmunizacion-vigilancia",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "vaccines",
+      "title": "Vaccines and immunization: What is vaccination?",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "precautions",
+      "title": "Standard precautions in health care",
+      "organization": "OMS",
+      "url": "https://www.who.int/publications/m/item/standard-precautions-in-health-care",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "hands",
+      "title": "Gloves do not replace hand hygiene",
+      "organization": "OMS",
+      "url": "https://www.who.int/news/item/05-05-2025-gloves-do-not-replace-hand-hygiene---reminder-from-who",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "ppe",
+      "title": "Aide-memoire: personal protective equipment",
+      "organization": "OMS Europa",
+      "url": "https://www.who.int/europe/publications/i/item/9789289055468",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "waste",
+      "title": "Health-care waste",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/health-care-waste",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "rights",
+      "title": "WHO launches first ever Patient Safety Rights Charter",
+      "organization": "OMS",
+      "url": "https://www.who.int/news/item/18-04-2024-who-launches-first-ever-patient-safety-rights-charter",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "safety",
+      "title": "Patient safety",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "falls",
+      "title": "Falls",
+      "organization": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/falls",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "vitals",
+      "title": "Vital signs",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/ency/article/002341.htm",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "oximetry",
+      "title": "Pulse Oximetry",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/lab-tests/pulse-oximetry/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nutrition",
+      "title": "Nutrition",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/nutrition.html",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "ins_food",
+      "title": "Guías alimentarias para la población peruana",
+      "organization": "INS",
+      "url": "https://www.gob.pe/institucion/ins/campa%C3%B1as/27708-guias-alimentarias-para-la-poblacion-peruana",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "support",
+      "title": "Nutritional Support",
+      "organization": "MedlinePlus / NLM",
+      "url": "https://medlineplus.gov/nutritionalsupport.html",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nci_respiratory",
+      "title": "Introduction to the Respiratory System",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/respiratory/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "nci_urinary",
+      "title": "Introduction to the Urinary System",
+      "organization": "NCI / NIH",
+      "url": "https://training.seer.cancer.gov/anatomy/urinary/",
+      "consulted_on": "2026-12-01"
+    },
+    {
+      "id": "cdc_clean",
+      "title": "Cleaning and Disinfecting",
+      "organization": "CDC",
+      "url": "https://www.cdc.gov/hygiene/cleaning-disinfecting/index.html",
+      "consulted_on": "2026-12-01"
+    }
+  ]
+}

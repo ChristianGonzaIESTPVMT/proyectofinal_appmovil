@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@drawable/bg_card" android:foreground="?attr/selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space_lg">
+    <ImageView android:id="@+id/learning_icon" android:layout_width="@dimen/logo_size" android:layout_height="@dimen/logo_size" android:src="@drawable/ic_book" android:contentDescription="@null" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_number" android:textAppearance="@style/Text.Villa.Eyebrow" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_title" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_intro" android:textAppearance="@style/Text.Villa.Secondary" android:layout_marginTop="@dimen/space_lg"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/learning_progress" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_lg"/>
+    <ProgressBar android:id="@+id/learning_bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="@dimen/space_sm" android:layout_marginTop="@dimen/space_sm" android:max="100" android:progressTint="@color/brand_deep_teal" android:importantForAccessibility="no"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/learning_open" android:textAppearance="@style/Text.Villa.Eyebrow" android:layout_marginTop="@dimen/space_lg"/>
+</LinearLayout>

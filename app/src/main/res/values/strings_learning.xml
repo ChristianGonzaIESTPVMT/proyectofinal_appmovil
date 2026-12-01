@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="learning_catalog">Unidades educativas</string>
+    <string name="learning_scope">Contenido educativo complementario. No sustituye las prácticas supervisadas ni la atención profesional. Estas unidades no son sílabos oficiales.</string>
+    <string name="learning_validation">Fuentes consultadas · Pendiente de revisión docente y sanitaria. Sin evidencia de validación por especialistas.</string>
+    <string name="learning_choose">Elige por dónde comenzar</string>
+    <string name="learning_objectives">Qué aprenderás</string>
+    <string name="learning_curriculum">Relación con el catálogo curricular</string>
+    <string name="learning_lessons">Tres microlecciones</string>
+    <string name="learning_objective">Objetivo de aprendizaje</string>
+    <string name="learning_fundamentals">Conceptos fundamentales</string>
+    <string name="learning_example">Ejemplo educativo</string>
+    <string name="learning_keys">Conceptos clave</string>
+    <string name="learning_summary">En pocas palabras</string>
+    <string name="learning_references">Referencias consultadas</string>
+    <string name="learning_begin">Comenzar unidad</string>
+    <string name="learning_continue_unit">Continuar unidad</string>
+    <string name="learning_review">Repasar unidad</string>
+    <string name="learning_open">Abrir unidad</string>
+    <string name="learning_unit_number">Unidad %1$02d</string>
+    <string name="learning_lesson_number">Lección %1$d de 3</string>
+    <string name="learning_stats">Lecciones completadas: %1$d / %2$d · %3$d%%</string>
+    <string name="learning_complete">Completar lección</string>
+    <string name="learning_done">Lección completada</string>
+    <string name="learning_pending">Por completar</string>
+    <string name="learning_previous">Lección anterior</string>
+    <string name="learning_next">Lección siguiente</string>
+    <string name="learning_confirmation">Avance guardado</string>
+    <string name="learning_confirmation_body">%1$s\n%2$s\n\nMarcar la lectura no equivale a aprobar una evaluación ni acredita una competencia clínica.</string>
+    <string name="learning_back_unit">Volver a la unidad</string>
+    <string name="learning_continue">Continuar aprendiendo</string>
+    <string name="learning_resume">Retomar última lección</string>
+    <string name="learning_error">No se pudo cargar Aprende. Revisa el contenido local e inténtalo de nuevo.</string>
+    <string name="learning_back_catalog">Ir a unidades educativas</string>
+    <string name="learning_related">Aprende sobre este tema</string>
+    <string name="learning_summary_title">Tu avance en Aprende</string>
+    <string name="learning_progress_note">Este resumen cuenta lecturas completadas. Insignias, actividades y evaluaciones se desarrollarán en los hitos correspondientes.</string>
+    <string name="learning_breadcrumb">%1$s · Lección %2$d de 3</string>
+    <string name="learning_reference">%1$s — %2$s\n%3$s\nConsulta: %4$s</string>
+</resources>

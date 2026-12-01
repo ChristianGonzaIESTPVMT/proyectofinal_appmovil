@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Text.Villa.Body" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="Text.Villa.Secondary" parent="Text.Villa.Body">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="Text.Villa.Caption" parent="Text.Villa.Secondary">
+        <item name="android:textSize">@dimen/text_caption</item>
+    </style>
+    <style name="Text.Villa.Title" parent="Text.Villa.Body">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Text.Villa.Section" parent="Text.Villa.Title">
+        <item name="android:textSize">@dimen/text_section</item>
+    </style>
+    <style name="Text.Villa.Eyebrow" parent="Text.Villa.Caption">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/brand_deep_teal</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+    <style name="Widget.Villa.Button" parent="Widget.AppCompat.Button">
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/surface</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:background">@drawable/bg_primary_button</item>
+        <item name="android:backgroundTint">@null</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:padding">@dimen/space_md</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+    <style name="Widget.Villa.Button.Outline" parent="Widget.Villa.Button">
+        <item name="android:textColor">@color/brand_deep_teal</item>
+        <item name="android:background">@drawable/bg_outline_button</item>
+    </style>
+    <style name="Widget.Villa.Button.Text" parent="Widget.Villa.Button.Outline">
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+</resources>

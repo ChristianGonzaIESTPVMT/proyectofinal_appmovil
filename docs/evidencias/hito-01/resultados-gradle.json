@@ -1,0 +1,37 @@
+{
+  "fecha_local": "2026-12-01",
+  "zona": "America/Lima",
+  "assembleDebug": "aprobado",
+  "testDebugUnitTest": {
+    "tests": "10",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  "connectedDebugAndroidTest": {
+    "tests": "16",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  "lintDebug": {
+    "errores": 0,
+    "advertencias": 4,
+    "reglas": [
+      "Overdraw",
+      "UnusedResources",
+      "UnusedResources",
+      "UnusedResources"
+    ]
+  },
+  "dispositivo": "Medium_Phone, Android 17 (API 37), 1080x2400, densidad 420",
+  "versiones": {
+    "AGP": "9.5.3",
+    "Gradle": "9.6.0",
+    "minSdk": 24,
+    "compileSdk": 37,
+    "targetSdk": 37,
+    "daemonJDK": 25
+  },
+  "capturas_instrumentadas": 7
+}

@@ -1,5 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="brand_blue">#0D47A1</color>
+    <color name="brand_teal">#009688</color>
+    <color name="brand_deep_teal">#006B70</color>
+    <color name="teal_light">#E0F2F1</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="background">#F5F7FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#10243E</color>
+    <color name="text_secondary">#546E7A</color>
+    <color name="border">#DCE4EB</color>
+    <color name="correct">#2E7D32</color>
+    <color name="incorrect">#C62828</color>
+    <color name="warning">#E6A23C</color>
+    <color name="information">#1976D2</color>
+    <color name="module_competencies">#1565C0</color>
+    <color name="module_learn">#00897B</color>
+    <color name="module_instruments">#0288D1</color>
+    <color name="module_activities">#7C3AED</color>
+    <color name="module_quizzes">#C77800</color>
+    <color name="quiz_text">#805000</color>
+    <color name="purple_light">#F1EBFE</color>
+    <color name="warning_light">#FFF3DD</color>
+    <color name="green_light">#EAF4EB</color>
+    <color name="ripple">#1F006B70</color>
+    <color name="transparent">#00000000</color>
 </resources>

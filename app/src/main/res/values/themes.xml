@@ -1,9 +1,24 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.VillaSalud" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- H1 usa modo claro. Los colores semánticos permiten añadir modo oscuro después. -->
+    <style name="Base.Theme.VillaSalud" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_blue</item>
+        <item name="colorPrimaryVariant">@color/brand_blue</item>
+        <item name="colorSecondary">@color/brand_deep_teal</item>
+        <item name="colorOnPrimary">@color/surface</item>
+        <item name="colorOnSecondary">@color/surface</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/brand_deep_teal</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/surface</item>
     </style>
-
-    <style name="Theme.VillaSalud" parent="Base.Theme.VillaSalud" />
+    <style name="Theme.VillaSalud" parent="Base.Theme.VillaSalud"/>
+    <style name="Theme.VillaSalud.Starting" parent="Theme.VillaSalud">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
 </resources>

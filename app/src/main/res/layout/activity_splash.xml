@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splash_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="@dimen/space_2xl"
+    android:background="@color/background">
+    <ImageView
+        android:layout_width="@dimen/splash_logo"
+        android:layout_height="@dimen/splash_logo"
+        android:src="@drawable/ic_brand"
+        android:contentDescription="@string/brand_description"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textAppearance="@style/Text.Villa.Title"
+        android:layout_marginTop="@dimen/space_xl"
+        android:gravity="center"
+        android:textSize="@dimen/text_brand"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/institution"
+        android:textAppearance="@style/Text.Villa.Secondary"
+        android:layout_marginTop="@dimen/space_sm"
+        android:gravity="center"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/program"
+        android:textAppearance="@style/Text.Villa.Caption"
+        android:layout_marginTop="@dimen/space_xs"
+        android:gravity="center"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/loading"
+        android:textAppearance="@style/Text.Villa.Caption"
+        android:layout_marginTop="@dimen/space_2xl"
+        android:gravity="center"/>
+</LinearLayout>

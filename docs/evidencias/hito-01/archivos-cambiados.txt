@@ -1,0 +1,119 @@
+Inventario al finalizar H1, sin commit ni push.
+
+Cambios preexistentes conservados: .idea/gradle.xml, .idea/misc.xml y
+ gradle/wrapper/gradle-wrapper.properties. En gradle/libs.versions.toml el cambio
+ de AGP 9.3.3 a 9.5.3 ya existía; H1 solo cambia el alias Activity KTX por Activity.
+Los prefijos corresponden a git status (M modificado, D retirado, ?? nuevo).
+
+ M .idea/gradle.xml
+ M .idea/misc.xml
+ M app/build.gradle.kts
+ D app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/ExampleInstrumentedTest.java
+ M app/src/main/AndroidManifest.xml
+ D app/src/main/java/pe/edu/iestpvillamaria/villasalud/MainActivity.java
+ D app/src/main/res/drawable/ic_launcher_background.xml
+ D app/src/main/res/drawable/ic_launcher_foreground.xml
+ D app/src/main/res/layout/activity_main.xml
+ D app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+ D app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+ D app/src/main/res/mipmap-hdpi/ic_launcher.webp
+ D app/src/main/res/mipmap-hdpi/ic_launcher_round.webp
+ D app/src/main/res/mipmap-mdpi/ic_launcher.webp
+ D app/src/main/res/mipmap-mdpi/ic_launcher_round.webp
+ D app/src/main/res/mipmap-xhdpi/ic_launcher.webp
+ D app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp
+ D app/src/main/res/mipmap-xxhdpi/ic_launcher.webp
+ D app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp
+ D app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp
+ D app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp
+ D app/src/main/res/values-night/themes.xml
+ M app/src/main/res/values/colors.xml
+ M app/src/main/res/values/strings.xml
+ M app/src/main/res/values/themes.xml
+ M app/src/main/res/xml/backup_rules.xml
+ M app/src/main/res/xml/data_extraction_rules.xml
+ D app/src/test/java/pe/edu/iestpvillamaria/villasalud/ExampleUnitTest.java
+ M gradle/libs.versions.toml
+ M gradle/wrapper/gradle-wrapper.properties
+?? AGENTS.md
+?? README.md
+?? app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/database/ProfileDatabaseTest.java
+?? app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/ui/NavigationTest.java
+?? app/src/main/assets/content/README.txt
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/data/ProfileRepository.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/database/DatabaseSchema.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/database/VillaSaludDbHelper.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/LocalProfile.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/actividades/ActividadesActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/AprendeActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/aprende/UnidadesActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/carrera/CarreraActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/common/BaseActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/common/Navigation.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/common/PendingActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/competencias/CompetenciasActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/cuestionarios/CuestionariosActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/inicio/ExploraActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/inicio/InicioActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/inicio/SplashActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/instrumental/InstrumentalActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/perfil/PerfilActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/progreso/ProgresoActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/utils/ProfileValidator.java
+?? app/src/main/res/color/nav_item.xml
+?? app/src/main/res/drawable/bg_card.xml
+?? app/src/main/res/drawable/bg_icon.xml
+?? app/src/main/res/drawable/bg_outline_button.xml
+?? app/src/main/res/drawable/bg_primary_button.xml
+?? app/src/main/res/drawable/bg_soft.xml
+?? app/src/main/res/drawable/ic_activities.xml
+?? app/src/main/res/drawable/ic_back.xml
+?? app/src/main/res/drawable/ic_book.xml
+?? app/src/main/res/drawable/ic_brand.xml
+?? app/src/main/res/drawable/ic_career.xml
+?? app/src/main/res/drawable/ic_competencies.xml
+?? app/src/main/res/drawable/ic_explore.xml
+?? app/src/main/res/drawable/ic_forward.xml
+?? app/src/main/res/drawable/ic_home.xml
+?? app/src/main/res/drawable/ic_instruments.xml
+?? app/src/main/res/drawable/ic_progress.xml
+?? app/src/main/res/drawable/ic_quiz.xml
+?? app/src/main/res/drawable/illustration_learning.xml
+?? app/src/main/res/drawable/splash_background.xml
+?? app/src/main/res/layout/activity_dashboard.xml
+?? app/src/main/res/layout/activity_home.xml
+?? app/src/main/res/layout/activity_pending.xml
+?? app/src/main/res/layout/activity_profile.xml
+?? app/src/main/res/layout/activity_progress.xml
+?? app/src/main/res/layout/activity_shell.xml
+?? app/src/main/res/layout/activity_splash.xml
+?? app/src/main/res/layout/include_back.xml
+?? app/src/main/res/layout/include_brand.xml
+?? app/src/main/res/layout/item_navigation_card.xml
+?? app/src/main/res/menu/bottom_navigation.xml
+?? app/src/main/res/values-v31/themes.xml
+?? app/src/main/res/values/dimens.xml
+?? app/src/main/res/values/styles.xml
+?? app/src/test/java/pe/edu/iestpvillamaria/villasalud/utils/ProfileValidatorTest.java
+?? docs/HITO_01.md
+?? docs/IDENTIDAD_VISUAL.md
+?? docs/PLAN_DESARROLLO.md
+?? docs/REQUERIMIENTOS.md
+?? docs/evidencias/hito-01/01-inicio.png
+?? docs/evidencias/hito-01/02-explora.png
+?? docs/evidencias/hito-01/03-modulo-pendiente.png
+?? docs/evidencias/hito-01/04-aprende-invitado.png
+?? docs/evidencias/hito-01/05-perfil-opcional.png
+?? docs/evidencias/hito-01/06-aprende-perfil.png
+?? docs/evidencias/hito-01/07-progreso-inicial.png
+?? docs/evidencias/hito-01/08-perfil-tras-reabrir.png
+?? docs/evidencias/hito-01/09-inicio-texto-200.png
+?? docs/evidencias/hito-01/10-perfil-texto-200.png
+?? docs/evidencias/hito-01/11-progreso-texto-200.png
+?? docs/evidencias/hito-01/12-inicio-horizontal.png
+?? docs/evidencias/hito-01/13-explora-horizontal.png
+?? docs/evidencias/hito-01/14-perfil-teclado.png
+?? docs/evidencias/hito-01/README.md
+?? docs/evidencias/hito-01/archivos-cambiados.txt
+?? docs/evidencias/hito-01/resultados-gradle.json
+?? docs/evidencias/hito-01/verificacion-dispositivo.json

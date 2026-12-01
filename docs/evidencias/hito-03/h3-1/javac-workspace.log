@@ -1,0 +1,459 @@
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:3: error: package org.junit does not exist
+import org.junit.Before;
+                ^
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:4: error: package org.junit does not exist
+import org.junit.Test;
+                ^
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:10: error: package org.junit does not exist
+import static org.junit.Assert.*;
+                       ^
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:2: error: package org.junit does not exist
+import org.junit.Before;
+                ^
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:3: error: package org.junit does not exist
+import org.junit.Test;
+                ^
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:5: error: package org.junit does not exist
+import static org.junit.Assert.*;
+                       ^
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:3: error: package org.junit does not exist
+import org.junit.Test;
+                ^
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:5: error: package org.junit does not exist
+import static org.junit.Assert.assertEquals;
+                       ^
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:5: error: static import only from classes and interfaces
+import static org.junit.Assert.assertEquals;
+^
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:17: error: cannot find symbol
+    @Before public void setUp() {
+     ^
+  symbol:   class Before
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:29: error: cannot find symbol
+    @Test public void acceptsConsistentSixSemesterCatalog() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:35: error: cannot find symbol
+    @Test public void findsStableIds() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:41: error: cannot find symbol
+    @Test public void unknownOrMissingIdReturnsNull() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:48: error: cannot find symbol
+    @Test public void filtersWithoutChangingCatalog() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:57: error: cannot find symbol
+    @Test public void exposesUnmodifiableMasterLists() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:63: error: cannot find symbol
+    @Test public void rejectsDuplicateModuleIds() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:68: error: cannot find symbol
+    @Test public void rejectsDuplicateUnitIds() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:73: error: cannot find symbol
+    @Test public void rejectsUnknownModuleRelationship() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:78: error: cannot find symbol
+    @Test public void rejectsUnitInWrongSemester() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:83: error: cannot find symbol
+    @Test public void rejectsHoursThatDoNotMatchModule() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:88: error: cannot find symbol
+    @Test public void rejectsOverlappingModuleSemesters() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:93: error: cannot find symbol
+    @Test public void rejectsBlankTopics() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:98: error: cannot find symbol
+    @Test public void rejectsUnstableIdAndInvalidCredits() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:105: error: cannot find symbol
+    @Test public void rejectsEmptyContent() {
+     ^
+  symbol:   class Test
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:12: error: cannot find symbol
+    @Before public void data() {
+     ^
+  symbol:   class Before
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:26: error: cannot find symbol
+    @Test public void validatesEightUnitsAndThreeOrderedLessonsEach() {
+     ^
+  symbol:   class Test
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:31: error: cannot find symbol
+    @Test public void rejectsDuplicateIdentifiers() {
+     ^
+  symbol:   class Test
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:34: error: cannot find symbol
+    @Test public void rejectsMissingParentAndOrderGaps() {
+     ^
+  symbol:   class Test
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:40: error: cannot find symbol
+    @Test public void rejectsUnverifiedClaimsAndMissingReferences() {
+     ^
+  symbol:   class Test
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:46: error: cannot find symbol
+    @Test public void rejectsArtificialCurriculumRelations() {
+     ^
+  symbol:   class Test
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:50: error: cannot find symbol
+    @Test public void rejectsEmptyRequiredText() {
+     ^
+  symbol:   class Test
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:54: error: cannot find symbol
+    @Test public void adjacentLessonsStayInTheirUnit() {
+     ^
+  symbol:   class Test
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:59: error: cannot find symbol
+    @Test public void calculatesRealRoundedDownProgressAndIgnoresStaleIds() {
+     ^
+  symbol:   class Test
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:65: error: cannot find symbol
+    @Test public void completedUnitReturnsFirstLessonForReviewAndNeverExceedsHundred() {
+     ^
+  symbol:   class Test
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:8: error: cannot find symbol
+    @Test public void emptyNameIsOptional() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:14: error: cannot find symbol
+    @Test public void normalizesLeadingTrailingAndRepeatedSpaces() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:18: error: cannot find symbol
+    @Test public void normalizesUnicodeSpacesAndTabs() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:22: error: cannot find symbol
+    @Test public void permitsThirtyCodePointsAfterNormalization() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:26: error: cannot find symbol
+    @Test public void rejectsThirtyOneCodePoints() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:30: error: cannot find symbol
+    @Test public void countsSupplementaryCharactersOnce() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:35: error: cannot find symbol
+    @Test public void preservesAccentsAndPunctuation() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:40: error: cannot find symbol
+    @Test public void rejectsControlCharacters() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:44: error: cannot find symbol
+    @Test public void rejectsInvisibleFormatting() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:48: error: cannot find symbol
+    @Test public void rejectsUnpairedSurrogates() {
+     ^
+  symbol:   class Test
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:31: error: cannot find symbol
+        assertEquals(3, catalog.modules.size());
+        ^
+  symbol:   method assertEquals(int,int)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:32: error: cannot find symbol
+        assertEquals(6, catalog.units.size());
+        ^
+  symbol:   method assertEquals(int,int)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:37: error: cannot find symbol
+        assertSame(modules.get(0), catalog.findModule("mp_01"));
+        ^
+  symbol:   method assertSame(ProfessionalModule,ProfessionalModule)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:38: error: cannot find symbol
+        assertSame(units.get(5), catalog.findUnit("ud_test_6"));
+        ^
+  symbol:   method assertSame(CurriculumUnit,CurriculumUnit)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:43: error: cannot find symbol
+        assertNull(catalog.findUnit(null));
+        ^
+  symbol:   method assertNull(CurriculumUnit)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:44: error: cannot find symbol
+        assertNull(catalog.findUnit("UD_TEST_1"));
+        ^
+  symbol:   method assertNull(CurriculumUnit)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:45: error: cannot find symbol
+        assertNull(catalog.findModule("mp_99"));
+        ^
+  symbol:   method assertNull(ProfessionalModule)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:50: error: cannot find symbol
+        assertEquals(2, catalog.unitsForModule("mp_02").size());
+        ^
+  symbol:   method assertEquals(int,int)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:51: error: cannot find symbol
+        assertEquals("ud_test_3", catalog.unitsForSemester(3).get(0).id);
+        ^
+  symbol:   method assertEquals(String,String)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:53: error: cannot find symbol
+        assertEquals(6, catalog.units.size());
+        ^
+  symbol:   method assertEquals(int,int)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:54: error: cannot find symbol
+        assertTrue(catalog.unitsForSemester(7).isEmpty());
+        ^
+  symbol:   method assertTrue(boolean)
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:59: error: cannot find symbol
+        assertThrows(UnsupportedOperationException.class, () -> catalog.modules.clear());
+        ^
+  symbol:   method assertThrows(Class<UnsupportedOperationException>,()->catalo[...]ear())
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:60: error: cannot find symbol
+        assertThrows(UnsupportedOperationException.class, () -> catalog.units.clear());
+        ^
+  symbol:   method assertThrows(Class<UnsupportedOperationException>,()->catalo[...]ear())
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\CurriculumCatalogTest.java:111: error: cannot find symbol
+        assertThrows(IllegalArgumentException.class, () -> new CurriculumCatalog(modules, units));
+        ^
+  symbol:   method assertThrows(Class<IllegalArgumentException>,()->new Cu[...]nits))
+  location: class CurriculumCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:27: error: cannot find symbol
+        LearningCatalog c=catalog(); assertEquals(24,c.lessons.size());
+                                     ^
+  symbol:   method assertEquals(int,int)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:28: error: cannot find symbol
+        for(LearningUnit u:c.units) assertEquals(3,c.lessonsFor(u.id).size());
+                                    ^
+  symbol:   method assertEquals(int,int)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:29: error: cannot find symbol
+        assertNull(c.findLesson("desconocida")); assertNull(c.findUnit(null));
+        ^
+  symbol:   method assertNull(LearningLesson)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:29: error: cannot find symbol
+        assertNull(c.findLesson("desconocida")); assertNull(c.findUnit(null));
+                                                 ^
+  symbol:   method assertNull(LearningUnit)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:32: error: cannot find symbol
+        lessons.set(1,lessons.get(0)); assertThrows(IllegalArgumentException.class,this::catalog);
+                                       ^
+  symbol:   method assertThrows(Class<IllegalArgumentException>,this::catalog)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:36: error: cannot find symbol
+        assertThrows(IllegalArgumentException.class,this::catalog);
+        ^
+  symbol:   method assertThrows(Class<IllegalArgumentException>,this::catalog)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:38: error: cannot find symbol
+        assertThrows(IllegalArgumentException.class,this::catalog);
+        ^
+  symbol:   method assertThrows(Class<IllegalArgumentException>,this::catalog)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:42: error: cannot find symbol
+        assertThrows(IllegalArgumentException.class,this::catalog);
+        ^
+  symbol:   method assertThrows(Class<IllegalArgumentException>,this::catalog)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:44: error: cannot find symbol
+        assertThrows(IllegalArgumentException.class,this::catalog);
+        ^
+  symbol:   method assertThrows(Class<IllegalArgumentException>,this::catalog)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:48: error: cannot find symbol
+        assertThrows(IllegalArgumentException.class,this::catalog);
+        ^
+  symbol:   method assertThrows(Class<IllegalArgumentException>,this::catalog)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:52: error: cannot find symbol
+        assertThrows(IllegalArgumentException.class,this::catalog);
+        ^
+  symbol:   method assertThrows(Class<IllegalArgumentException>,this::catalog)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:56: error: cannot find symbol
+        assertNull(c.adjacent(first,-1)); assertEquals(c.lessons.get(1),c.adjacent(first,1));
+        ^
+  symbol:   method assertNull(LearningLesson)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:56: error: cannot find symbol
+        assertNull(c.adjacent(first,-1)); assertEquals(c.lessons.get(1),c.adjacent(first,1));
+                                          ^
+  symbol:   method assertEquals(LearningLesson,LearningLesson)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:57: error: cannot find symbol
+        assertNull(c.adjacent(c.lessons.get(2),1));
+        ^
+  symbol:   method assertNull(LearningLesson)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:61: error: cannot find symbol
+        assertEquals(1,p.completedCount(c.lessons)); assertEquals(4,p.percent(c.lessons));
+        ^
+  symbol:   method assertEquals(int,int)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:61: error: cannot find symbol
+        assertEquals(1,p.completedCount(c.lessons)); assertEquals(4,p.percent(c.lessons));
+                                                     ^
+  symbol:   method assertEquals(int,int)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:62: error: cannot find symbol
+        assertEquals(33,p.percent(c.lessonsFor("learn_1"))); assertEquals(0,p.percent(c.lessonsFor("learn_2")));
+        ^
+  symbol:   method assertEquals(int,int)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:62: error: cannot find symbol
+        assertEquals(33,p.percent(c.lessonsFor("learn_1"))); assertEquals(0,p.percent(c.lessonsFor("learn_2")));
+                                                             ^
+  symbol:   method assertEquals(int,int)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:63: error: cannot find symbol
+        assertEquals(c.lessons.get(1),p.firstPending(c.lessonsFor("learn_1")));
+        ^
+  symbol:   method assertEquals(LearningLesson,LearningLesson)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:67: error: cannot find symbol
+        LearningProgress p=new LearningProgress(ids,null); assertEquals(100,p.percent(c.lessons));
+                                                           ^
+  symbol:   method assertEquals(int,int)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:68: error: cannot find symbol
+        assertEquals(24,p.completedCount(c.lessons)); assertEquals(c.lessons.get(0),p.firstPending(c.lessonsFor("learn_1")));
+        ^
+  symbol:   method assertEquals(int,int)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:68: error: cannot find symbol
+        assertEquals(24,p.completedCount(c.lessons)); assertEquals(c.lessons.get(0),p.firstPending(c.lessonsFor("learn_1")));
+                                                      ^
+  symbol:   method assertEquals(LearningLesson,LearningLesson)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\models\LearningCatalogTest.java:69: error: cannot find symbol
+        assertEquals(0,p.percent(Collections.emptyList()));
+        ^
+  symbol:   method assertEquals(int,int)
+  location: class LearningCatalogTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:9: error: cannot find symbol
+        assertEquals("", ProfileValidator.normalize(null));
+        ^
+  symbol:   method assertEquals(String,String)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:10: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.NONE, ProfileValidator.validate(null));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:11: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.NONE, ProfileValidator.validate("    "));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:15: error: cannot find symbol
+        assertEquals("Ana Marφa", ProfileValidator.normalize("  Ana   Marφa  "));
+        ^
+  symbol:   method assertEquals(String,String)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:19: error: cannot find symbol
+        assertEquals("Ana Marφa", ProfileValidator.normalize("\u00a0Ana\t\u2003Marφa\u00a0"));
+        ^
+  symbol:   method assertEquals(String,String)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:23: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.NONE, ProfileValidator.validate("  " + "a".repeat(30) + "  "));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:27: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.TOO_LONG, ProfileValidator.validate("a".repeat(31)));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:31: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.NONE, ProfileValidator.validate("\uD83C\uDF3F".repeat(30)));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:32: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.TOO_LONG, ProfileValidator.validate("\uD83C\uDF3F".repeat(31)));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:36: error: cannot find symbol
+        assertEquals("Marφa-JosΘ OÆNeill", ProfileValidator.normalize("Marφa-JosΘ OÆNeill"));
+        ^
+  symbol:   method assertEquals(String,String)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:37: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.NONE, ProfileValidator.validate("Marφa-JosΘ OÆNeill"));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:41: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.INVALID_CHARACTERS, ProfileValidator.validate("Ana\u0000"));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:45: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.INVALID_CHARACTERS, ProfileValidator.validate("Ana\u200B"));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+C:\Users\PC 21\Documents\GitHub\proyectofinal_appmovil\app\src\test\java\pe\edu\iestpvillamaria\villasalud\utils\ProfileValidatorTest.java:49: error: cannot find symbol
+        assertEquals(ProfileValidator.Error.INVALID_CHARACTERS, ProfileValidator.validate("Ana\uD800"));
+        ^
+  symbol:   method assertEquals(Error,Error)
+  location: class ProfileValidatorTest
+95 errors
+javac_exit=1

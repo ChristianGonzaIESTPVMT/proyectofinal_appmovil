@@ -2,10 +2,74 @@
 
 ## Estado de cierre
 
-Entrega parcial cerrada a petición del usuario: «Termina hasta donde lo tienes».
-La implementación está guardada, pero H3 no se declara técnicamente aceptado. Quedan
-pendientes la recompilación del último ajuste de cabecera, la suite instrumentada completa
-y la revisión visual funcional. No se inició ningún hito posterior.
+**H3 no está técnicamente aceptado.** La revisión H3.1 del 1 de diciembre de 2026
+(America/Lima) confirmó el inventario local y ejecutó las reglas JVM por separado,
+pero las tareas Android y la aceptación en dispositivo siguen pendientes por problemas
+del entorno. El histórico de H3 se conserva más abajo; sus resultados no acreditan
+la última corrección de cabecera. No se inició ningún hito posterior.
+
+## H3.1 — revisión de aceptación técnica
+
+Punto de partida: árbol Git limpio en `03fa172` (`Implementa Aprende con progreso local
+en SQLite`). Se revisaron AGENTS.md, Gradle, identidad visual, código, pruebas y evidencias.
+No se modificaron la aplicación, los 41 casos instrumentados, el esquema, las dependencias
+ni las versiones. No se hicieron commits ni push.
+
+| Comprobación H3.1 | Resultado real |
+|---|---|
+| Compilar la corrección final de cabecera | Pendiente: los intentos de Gradle no han producido una compilación verificable |
+| `assembleDebug`, `testDebugUnitTest`, `lintDebug` | Invocados; no se dispone de resultados de estas tareas para el árbol actual |
+| Reglas JVM existentes, ejecución auxiliar | JUnit 4.13.2: 33/33 aprobadas, sin modificar casos; no equivale a `testDebugUnitTest` |
+| Estabilidad del emulador | No certificada: ADB aborta antes de enumerar dispositivos; se observaron procesos de emulador en la segunda comprobación |
+| 41 casos instrumentados existentes | Inventariados y conservados; 0 ejecutados en H3.1. `connectedDebugAndroidTest` bloqueado antes de ejecutar casos |
+| Ocho unidades / 24 lecciones | Inspección estática correcta: tres por unidad, IDs únicos, campos completos y relaciones curriculares válidas |
+| Finalización y actualización de progreso | Cálculos puros aprobados en JVM; finalización y refresco de UI en Android pendientes |
+| Repetir una lección sin duplicar avance | Revisión SQL: PK por lección y UPDATE condicionado; prueba SQLite Android pendiente de repetición |
+| Detener y reabrir la aplicación | Pendiente; reabrir un repositorio o recrear Activity no equivale a detener el proceso |
+| Perfil y migración SQLite v1→v2 | Revisión de código aditiva, sin DROP/REPLACE; prueba Android previa conservada, no repetida en H3.1 |
+| Texto al 200 %, horizontal y Atrás | Pendientes en H3; casos de navegación conservados, sin ejecución nueva |
+| Capturas funcionales reales de H3 | Ninguna obtenida en H3.1; no se reutilizan capturas H1/H2 como si fueran H3 |
+| Estado educativo | Las 24 lecciones conservan `sources_consulted_pending_review` |
+
+La inspección con Python estándar revisó los JSON locales, las 27 referencias y la buena
+formación de 69 archivos XML. No ejecuta `org.json`, no compila recursos Android y no
+constituye revisión docente o sanitaria. Inventario y resultados reproducibles:
+[`h3-1/contenido-estatico.json`](evidencias/hito-03/h3-1/contenido-estatico.json) y
+[`h3-1/verificar_contenido.py`](evidencias/hito-03/h3-1/verificar_contenido.py).
+
+### Diagnóstico del entorno y alcance de los resultados
+
+- El primer lanzador resolvió `user.home` como `C:\` y no pudo crear el lock de Gradle
+  en `C:\.gradle`. Al usar una caché temporal escribible, faltó inicialmente Gradle 9.6.0
+  y su descarga falló con `SocketException: Permission denied: getsockopt`.
+- Posteriormente apareció una distribución local de **la misma versión 9.6.0**. Se intentó
+  ejecutar con una copia temporal de la caché, en modo offline. Una primera copia encontró
+  un lock ocupado; la repetición excluyó los locks. El intento terminó en configuración con
+  `GeneratedClassCompilationException: Unable to compile generated classes`, antes de
+  ejecutar tareas Android (`gradle-cache-local.log`). Se repitió con `--stacktrace --info`
+  para diagnóstico (`gradle-diagnostico.log`): la causa anidada es
+  `AccessDeniedException` al cerrar `gradle-classloaders-9.6.0.jar`. Esto confirma un
+  problema de permisos en las herramientas, previo a compilar el código Android.
+  No es una compilación de la aplicación
+  aprobada; no hay evidencia de un fallo de su lógica que justifique modificarla.
+- `adb devices -l` termina con `Cannot mkdir '\.android': Permission denied`, antes de
+  comunicarse con el emulador. Su estabilidad, versión efectiva, foco, arranque y ausencia
+  de ANR no se pueden certificar. No se borraron datos ni se alteraron AVD del usuario.
+- JUnit directo sí ejecutó los 33 casos existentes (14 catálogo curricular, 9 aprendizaje,
+  10 validación del perfil). `javac --release 11` devolvió 0 pero emitió un diagnóstico
+  `AccessDeniedException` al cerrar archivos JAR; se conserva junto al resultado JUnit.
+  Los ensayos auxiliares con bibliotecas extraídas no resolvieron el classpath y no se
+  cuentan como compilaciones aprobadas. Ninguno de estos ensayos sustituye al APK.
+
+La incidencia histórica de «System UI isn't responding» pertenece al intento anterior de
+H3. H3.1 no vuelve a atribuir fallos de Espresso a System UI sin haberlos observado:
+no se ejecutó ningún caso instrumentado nuevo. Tampoco se ha demostrado un defecto nuevo
+de la aplicación que justifique cambiar su lógica o relajar pruebas.
+
+Las evidencias nuevas se separan en [`docs/evidencias/hito-03/h3-1`](evidencias/hito-03/h3-1/README.md).
+Para aceptar H3 faltan una compilación y lint del árbol actual, `testDebugUnitTest`, los 41
+casos completos en un emulador estable y el recorrido visual con capturas, persistencia tras
+cierre forzado, texto al 200 %, horizontal y Atrás. H4 permanece sin iniciar.
 
 ## Objetivo y alcance
 
@@ -243,7 +307,7 @@ procedimientos invasivos. Se enseña propósito y límites de cuidado, no compet
 El número general de emergencias médicas SAMU 106 se contrastó en la página de MINSA;
 no hay botón que realice llamadas ni permisos de teléfono.
 
-## Pruebas y resultados
+## Pruebas y resultados — histórico anterior a H3.1
 
 | Comprobación ejecutada | Resultado real |
 |---|---|
@@ -290,7 +354,10 @@ contiene dos tablas funcionales. Los casos anteriores y sus aserciones restantes
 
 ## Evidencias, accesibilidad y límites
 
-En `docs/evidencias/hito-03` se guardan informes JVM, lint, el XML instrumentado del
+Los resultados actuales se encuentran en `docs/evidencias/hito-03/h3-1`; su README
+separa los intentos bloqueados, JUnit directo e inspección estática. No hay capturas
+funcionales nuevas ni verificación visual de H3. Los informes de la carpeta raíz son
+históricos anteriores a H3.1. Allí se guardan informes JVM, lint, el XML instrumentado del
 primer intento, la incidencia de System UI y el log parcial de la repetición. El manifiesto
 incluye las 27 referencias consultadas. No se entregan capturas funcionales de H3 ni se
 presenta el aviso del sistema como evidencia de aceptación visual. Esas capturas quedan
@@ -305,19 +372,19 @@ específica. La compatibilidad física y API 24 debe verificarse en un dispositi
 
 ## Criterios de aceptación
 
-| Criterio | Estado de esta entrega |
+| Criterio | Estado al cierre de H3.1 |
 |---|---|
-| Ocho unidades y 24 lecciones con contenido local | Implementado; carga comprobada en Android |
-| Tres lecciones por unidad, IDs, fuentes y relaciones | Validaciones implementadas y pruebas de reglas aprobadas |
-| Pantallas reutilizables y enlaces H2 válidos | Implementados; recorrido completo pendiente de cierre de instrumentación |
-| Avance invitado, repetición sin duplicados y porcentajes | Implementados; pruebas SQLite aprobadas en el primer intento |
-| Migración v1→v2 y conservación de perfil | Prueba SQLite aprobada en el primer intento |
-| Continuación y actualización de listas al volver | Implementadas; última corrección de cabecera pendiente de prueba |
-| Persistencia después de detener el proceso | Reapertura de repositorio probada; cierre forzado manual pendiente |
-| Texto al 200 %, horizontal, Atrás y capturas de H3 | Cierre visual pendiente |
-| Ausencia de regresiones H1/H2 | Suite conservada; requiere repetición completa sin interferencia de System UI |
-| Sílabo y tecnologías existentes | Conservados; sin dependencias ni versiones nuevas |
-| Validación académica y sanitaria | Pendiente; se informa en todas las lecciones |
+| Ocho unidades y 24 lecciones con contenido local | Inventario y campos verificados estáticamente; recorrido Android pendiente de repetición |
+| Tres lecciones por unidad, IDs, fuentes y relaciones | Inspección estática correcta; reglas JVM aprobadas por JUnit directo |
+| Pantallas reutilizables y enlaces H2 válidos | Código y casos conservados; recorrido instrumentado actual pendiente |
+| Avance invitado, repetición sin duplicados y porcentajes | Reglas puras aprobadas; SQL revisado; comprobación Android actual pendiente |
+| Migración v1→v2 y conservación de perfil | Código aditivo revisado; prueba histórica conservada, sin repetición H3.1 |
+| Continuación y actualización de listas al volver | Referencia de cabecera revisada; compilación y prueba de regresión pendientes |
+| Persistencia después de detener el proceso | Pendiente; no se confunde recreación de Activity con cierre forzado |
+| Texto al 200 %, horizontal, Atrás y capturas de H3 | Pendientes por bloqueo de ADB |
+| Ausencia de regresiones H1/H2 | 41 casos conservados; suite completa sin ejecutar en H3.1 |
+| Sílabo y tecnologías existentes | Conservados; sin cambios de lógica, dependencias ni versiones |
+| Validación académica y sanitaria | Pendiente; las 24 lecciones mantienen su estado referencial |
 
 No se marca H3 como técnicamente completo hasta cerrar las verificaciones pendientes.
 

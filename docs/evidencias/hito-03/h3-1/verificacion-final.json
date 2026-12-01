@@ -1,0 +1,8 @@
+{
+  "local_document_links_valid": true,
+  "protected_version_files_unchanged": true,
+  "app_source_and_tests_unchanged": true,
+  "AGENTS_unchanged": true,
+  "git_diff_check": "passed",
+  "technical_acceptance": false
+}

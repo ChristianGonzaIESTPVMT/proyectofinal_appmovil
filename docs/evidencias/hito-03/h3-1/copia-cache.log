@@ -1,0 +1,6 @@
+
+2026/12/01 09:58:02 ERROR 33 (0x00000021) Copying File C:\Users\PC 21\.gradle\caches\modules-2\modules-2.lock
+The process cannot access the file because another process has locked a portion of the file.
+
+
+robocopy_exit=9

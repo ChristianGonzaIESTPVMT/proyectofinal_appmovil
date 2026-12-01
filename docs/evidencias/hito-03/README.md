@@ -1,4 +1,7 @@
-# Evidencias de H3 — entrega parcial
+# Evidencias de H3 y revisión H3.1
+
+La revisión actual está en [h3-1/README.md](h3-1/README.md). H3 sigue sin aceptación técnica.
+Los archivos de esta carpeta raíz son evidencia histórica anterior a H3.1:
 
 - `resultados-gradle.json`: alcance exacto de los resultados, 33 unitarias y lint 0/0.
 - `TEST-*.xml`: informes de pruebas JVM.

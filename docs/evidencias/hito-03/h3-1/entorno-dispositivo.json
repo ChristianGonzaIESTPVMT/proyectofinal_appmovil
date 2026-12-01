@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-12-01T09:55:29.9735162-05:00",
+  "processes": [
+    {
+      "Id": 11588,
+      "ProcessName": "adb"
+    },
+    {
+      "Id": 3724,
+      "ProcessName": "emulator"
+    },
+    {
+      "Id": 12168,
+      "ProcessName": "qemu-system-x86_64"
+    }
+  ],
+  "stable_emulator_verified": false,
+  "reason": "ADB aborta antes de enumerar dispositivos; hay procesos de emulador pero no se pudo comprobar estabilidad, API, foco ni ANR",
+  "functional_screenshots": 0
+}

@@ -1,0 +1,57 @@
+{
+  "date_local": "2026-12-01",
+  "timezone": "America/Lima",
+  "git_base": "03fa172",
+  "technical_acceptance": false,
+  "assembleDebug": {
+    "status": "blocked_before_task_execution",
+    "reason": "Gradle configuration: Unable to compile generated classes",
+    "root_cause": "java.nio.file.AccessDeniedException on closing gradle-classloaders-9.6.0.jar during Gradle configuration"
+  },
+  "testDebugUnitTest": {
+    "status": "blocked_before_task_execution"
+  },
+  "lintDebug": {
+    "status": "blocked_before_task_execution"
+  },
+  "direct_junit": {
+    "tests": 33,
+    "passed": 33,
+    "failures": 0,
+    "runner": "JUnitCore 4.13.2",
+    "equivalent_to_gradle_task": false,
+    "compiler_caveat": "javac returned 0 but emitted AccessDeniedException on closing JARs; logs retained"
+  },
+  "static_content": {
+    "units": 8,
+    "lessons": 24,
+    "lessons_per_unit": 3,
+    "references": 27,
+    "pending_review_lessons": 24,
+    "well_formed_xml": 69
+  },
+  "connectedDebugAndroidTest": {
+    "discovered": 41,
+    "executed": 0,
+    "passed": null,
+    "failed": null,
+    "status": "blocked_before_instrumentation"
+  },
+  "emulator_stability": "not_verified_adb_cannot_start",
+  "new_functional_screenshots": 0,
+  "force_stop_persistence": "pending",
+  "profile_and_migration_android_repeat": "pending",
+  "text_200_percent": "pending",
+  "landscape": "pending",
+  "back_navigation_android_repeat": "pending",
+  "application_changes": false,
+  "test_changes": false,
+  "toolchain_or_dependency_changes": false,
+  "commits_or_push": false,
+  "H4_started": false,
+  "failure_attribution": {
+    "current": "environment_permissions_before_android_tasks",
+    "application_failure_proven": false,
+    "historical_system_ui": "retained as historical evidence; no new instrumented failure observed"
+  }
+}

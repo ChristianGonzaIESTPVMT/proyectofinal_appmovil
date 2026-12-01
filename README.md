@@ -6,7 +6,7 @@ sobre cuidados básicos. Orientado a conocer Enfermería Técnica y aprender de 
 
 ## Estado
 
-H1 y H2 completados; implementación de H3 guardada con verificación de dispositivo pendiente. Nuestra carrera reúne la presentación,
+H1 y H2 completados; H3 implementado, con aceptación técnica pendiente tras H3.1 por bloqueos del entorno. Nuestra carrera reúne la presentación,
 perfil formativo, itinerario, galería vacía y contacto. El catálogo permite explorar
 3 módulos profesionales, 24 fichas y una ruta de 6 semestres con ListView, ArrayAdapter
 y Spinner. Los contenidos principales están en JSON local y no requieren perfil ni red.
@@ -116,3 +116,27 @@ escriben sus imágenes en un subdirectorio `hito-02` recuperado por Gradle.
 Verificación H2: assembleDebug correcto, 24 pruebas unitarias y 27 instrumentadas
 aprobadas (incluyen las de H1); lintDebug sin errores ni advertencias. La repetición
 específica de capturas también pasó. Ver [evidencias H2](docs/evidencias/hito-02/README.md).
+
+## Validación H3.1 — 1 de diciembre de 2026
+
+**H3 todavía no cumple todos los criterios de aceptación técnica.** Los intentos de
+`assembleDebug`, `testDebugUnitTest`, `lintDebug` y `connectedDebugAndroidTest` no aportaron
+un resultado Android aprobable en este entorno. Se conservaron los 41 casos instrumentados;
+ninguno se ejecutó en esta revisión. ADB falla antes de listar dispositivos por permisos
+sobre `\.android`; los primeros intentos de Gradle encontraron problemas de caché/red.
+El intento offline con la distribución local 9.6.0 falló durante la configuración del
+catálogo de versiones (`Unable to compile generated classes`), antes de ejecutar tareas
+Android. El diagnóstico señala `AccessDeniedException` sobre un JAR de Gradle.
+Los logs se conservan íntegros en las evidencias.
+
+La comprobación auxiliar de las reglas JVM produjo 33/33 casos aprobados con JUnit directo
+(no mediante Gradle; incluye diagnóstico del compilador al cerrar JAR). La inspección
+estática confirmó ocho unidades, 24 lecciones, 27 referencias, relaciones válidas y 69 XML
+bien formados. Las 24 lecciones siguen siendo contenido educativo referencial pendiente
+de revisión docente y sanitaria.
+
+Siguen pendientes la compilación de la corrección de cabecera, la suite completa, la
+persistencia tras detener/reabrir y la revisión visual al 200 %, horizontal y Atrás con
+capturas reales. No se cambiaron versiones, dependencias, lógica ni pruebas; no se inició
+H4 ni se hicieron commits/push. Ver [informe H3](docs/HITO_03.md) y
+[evidencias H3.1](docs/evidencias/hito-03/h3-1/README.md).

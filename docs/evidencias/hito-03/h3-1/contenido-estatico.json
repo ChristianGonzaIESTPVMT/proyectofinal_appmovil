@@ -1,0 +1,252 @@
+{
+  "checked_at_utc": "2026-12-01T15:05:38.408940+00:00",
+  "scope": "Inspección estática con Python estándar; no prueba el parser org.json ni la ejecución Android",
+  "units": 8,
+  "lessons": 24,
+  "lessons_per_unit": 3,
+  "references": 27,
+  "pending_review_lessons": 24,
+  "unique_ids_valid_relations_required_fields": "passed",
+  "xml_well_formed_files": 69,
+  "instrumented_tests_discovered": 41,
+  "instrumented_tests_executed": 0,
+  "instrumented_inventory": [
+    {
+      "file": "app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/data/CurriculumContentTest.java",
+      "count": 4,
+      "methods": [
+        "loadsExactInstitutionAndModuleTotals",
+        "semesterDistributionMatchesProvidedItinerary",
+        "referentialStatusAndEmptyGalleryAreExplicit",
+        "rejectsMalformedJsonBrokenRelationshipsAndUnsupportedVersions"
+      ]
+    },
+    {
+      "file": "app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/data/LearningContentTest.java",
+      "count": 2,
+      "methods": [
+        "loadsAllRealAssetsAndValidReferencesWithoutNetwork",
+        "rejectsMalformedAssetsMissingFieldsAndFutureVersions"
+      ]
+    },
+    {
+      "file": "app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/database/LearningDatabaseTest.java",
+      "count": 5,
+      "methods": [
+        "browsingDoesNotCreateProfileAndInvalidIdsNeverWrite",
+        "guestCompletionIsIdempotentAndPreservesOriginalCompletionDate",
+        "reopenedRepositoryKeepsLastVisitAndNameChangesKeepProgress",
+        "migratesVersionOneWithoutChangingExistingProfileOrSeedingProgress",
+        "completingAllLessonsProducesOneHundredPercentAndEightCompleteUnits"
+      ]
+    },
+    {
+      "file": "app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/database/ProfileDatabaseTest.java",
+      "count": 7,
+      "methods": [
+        "readingAsGuestDoesNotInsertProfile",
+        "persistsAcrossHelperAndRepositoryReopening",
+        "editingPreservesIdentityAndDoesNotDuplicate",
+        "clearingNameKeepsSameProfile",
+        "rejectsInvalidNameWithoutOverwriting",
+        "sqlConstraintRejectsSecondProfile",
+        "versionAndOnlyNecessaryTableAreCreated"
+      ]
+    },
+    {
+      "file": "app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/ui/CurriculumNavigationTest.java",
+      "count": 7,
+      "methods": [
+        "allTwentyFourUnitSheetsOpenFromTheirModuleListsWithoutProfile",
+        "routeSpinnerCoversSixSemestersAndRetainsSelectionOnRecreation",
+        "invalidUnitIdsHaveRecoverableState",
+        "invalidModuleAndSemesterExtrasDoNotCrash",
+        "careerShowsEmptyGalleryAndAllowsLearningAsGuest",
+        "browsingPreservesExistingProfileIdentityNameAndCreationTime",
+        "captureRealHitoTwoScreens"
+      ]
+    },
+    {
+      "file": "app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/ui/LearningNavigationTest.java",
+      "count": 7,
+      "methods": [
+        "eightUnitsAndAllTwentyFourLessonsOpenThroughTheirListsAsGuest",
+        "completesConfirmsContinuesAndUpdatesUnitWithRealPercentage",
+        "previousNextReuseLessonAndRecreationKeepsCurrentIdentifier",
+        "invalidLessonAndUnitIdsAreRecoverableAndDoNotCreateProfile",
+        "homeAndLearnResumeTheLastActuallyVisitedLessonAfterRelaunch",
+        "validCurriculumLinkOpensLearnAndBackReturnsToOriginalSheet",
+        "returningToScrolledUnitListRefreshesTheDetachedHeaderTotal"
+      ]
+    },
+    {
+      "file": "app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/ui/NavigationTest.java",
+      "count": 9,
+      "methods": [
+        "discoveryRouteReachesItsModulesWithoutProfile",
+        "learningRouteReachesAllEducationalModulesAsGuest",
+        "switchesRoutesAndReturnsHomeWithoutAccumulatingScreens",
+        "profileIsOptionalAndCanBeSkippedWithoutCreatingRecord",
+        "savesEditsAndRestoresNameAfterActivityRelaunch",
+        "profileValidationPreventsOversizedName",
+        "profileDraftSurvivesActivityRecreation",
+        "detailTabSelectionClearsDetailAndKeepsCorrectRoute",
+        "captureRealHitoOneScreens"
+      ]
+    }
+  ],
+  "units_inventory": [
+    {
+      "id": "learn_anatomia",
+      "title": "Anatomía y fisiología básica",
+      "lessons": [
+        {
+          "id": "learn_anatomia_01",
+          "title": "Organización del cuerpo humano"
+        },
+        {
+          "id": "learn_anatomia_02",
+          "title": "Principales sistemas corporales"
+        },
+        {
+          "id": "learn_anatomia_03",
+          "title": "Órganos y funciones básicas"
+        }
+      ]
+    },
+    {
+      "id": "learn_auxilios",
+      "title": "Primeros auxilios",
+      "lessons": [
+        {
+          "id": "learn_auxilios_01",
+          "title": "Fundamentos de primeros auxilios"
+        },
+        {
+          "id": "learn_auxilios_02",
+          "title": "Reconocimiento de emergencias y solicitud de ayuda"
+        },
+        {
+          "id": "learn_auxilios_03",
+          "title": "Introducción a las lesiones frecuentes"
+        }
+      ]
+    },
+    {
+      "id": "learn_educacion",
+      "title": "Educación para la salud",
+      "lessons": [
+        {
+          "id": "learn_educacion_01",
+          "title": "Salud, enfermedad y prevención"
+        },
+        {
+          "id": "learn_educacion_02",
+          "title": "Hábitos de vida saludables"
+        },
+        {
+          "id": "learn_educacion_03",
+          "title": "Comunicación y promoción de la salud"
+        }
+      ]
+    },
+    {
+      "id": "learn_comunidad",
+      "title": "Salud pública y comunitaria",
+      "lessons": [
+        {
+          "id": "learn_comunidad_01",
+          "title": "Atención primaria en salud"
+        },
+        {
+          "id": "learn_comunidad_02",
+          "title": "Prevención y vigilancia epidemiológica"
+        },
+        {
+          "id": "learn_comunidad_03",
+          "title": "Inmunizaciones y actividades comunitarias"
+        }
+      ]
+    },
+    {
+      "id": "learn_bioseguridad",
+      "title": "Bioseguridad",
+      "lessons": [
+        {
+          "id": "learn_bioseguridad_01",
+          "title": "Principios de bioseguridad e higiene de manos"
+        },
+        {
+          "id": "learn_bioseguridad_02",
+          "title": "Equipos de protección personal"
+        },
+        {
+          "id": "learn_bioseguridad_03",
+          "title": "Residuos sanitarios, limpieza y desinfección"
+        }
+      ]
+    },
+    {
+      "id": "learn_cuidados",
+      "title": "Cuidados básicos del paciente",
+      "lessons": [
+        {
+          "id": "learn_cuidados_01",
+          "title": "Comunicación, dignidad y bienestar"
+        },
+        {
+          "id": "learn_cuidados_02",
+          "title": "Higiene y confort del paciente"
+        },
+        {
+          "id": "learn_cuidados_03",
+          "title": "Movilidad y seguridad del paciente"
+        }
+      ]
+    },
+    {
+      "id": "learn_signos",
+      "title": "Signos vitales",
+      "lessons": [
+        {
+          "id": "learn_signos_01",
+          "title": "Temperatura y frecuencia cardíaca"
+        },
+        {
+          "id": "learn_signos_02",
+          "title": "Frecuencia respiratoria y presión arterial"
+        },
+        {
+          "id": "learn_signos_03",
+          "title": "Saturación de oxígeno y registro de resultados"
+        }
+      ]
+    },
+    {
+      "id": "learn_nutricion",
+      "title": "Nutrición y dietas",
+      "lessons": [
+        {
+          "id": "learn_nutricion_01",
+          "title": "Nutrientes y grupos alimenticios"
+        },
+        {
+          "id": "learn_nutricion_02",
+          "title": "Alimentación equilibrada e hidratación"
+        },
+        {
+          "id": "learn_nutricion_03",
+          "title": "Introducción a las dietas hospitalarias"
+        }
+      ]
+    }
+  ],
+  "protected_sha256": {
+    "build.gradle.kts": "5dad2d59c54beb7d7801e06e1c795456d1bea58c0ccbeddfce159cd8f58c2fa8",
+    "app/build.gradle.kts": "b9dbe005de78466ec88ea5e820b6c62619eb7663fe24d8887d1959cf2e04600f",
+    "gradle/libs.versions.toml": "fa472aa7d38dde91260acb85b9dd166f476d2cdae6c33f82a3cb8424af4a2f5e",
+    "gradle/wrapper/gradle-wrapper.properties": "e794bf5b92bcfff634bd76a1a58aadeaab3d067253704d671f9ce53595241d7d",
+    "gradle/gradle-daemon-jvm.properties": "6c13aa5ba36690ccfbbb25a8807d01d98c15833e446d7ae82ddc726472cb8ef7"
+  },
+  "android_runtime_acceptance": "pending_environment"
+}

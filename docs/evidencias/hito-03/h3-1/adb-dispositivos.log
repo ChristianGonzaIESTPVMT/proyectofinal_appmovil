@@ -1,0 +1,2 @@
+12-01 09:55:26.682 12772 14248 F adb.exe : adb_utils.cpp:315 Cannot mkdir '\.android': Permission denied
+adb_exit=-1073740791

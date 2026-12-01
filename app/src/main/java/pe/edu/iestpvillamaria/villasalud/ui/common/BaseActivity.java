@@ -73,6 +73,11 @@ public abstract class BaseActivity extends AppCompatActivity {
         ((TextView) findViewById(viewId)).setText(stringId);
     }
 
+    /** Textos procedentes del contenido local, separados de los textos fijos de la interfaz. */
+    protected void setText(int viewId, CharSequence value) {
+        ((TextView) findViewById(viewId)).setText(value);
+    }
+
     /** La tarjeta es XML; Java solo asigna sus recursos y su evento OnClick. */
     protected void addCard(int title, int description, int icon, int color, Runnable action) {
         LinearLayout cards = findViewById(R.id.dashboard_cards);

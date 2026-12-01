@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="@dimen/space_lg" android:background="@drawable/bg_card" android:minHeight="@dimen/touch_target">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/row_unit_title" android:textAppearance="@style/Text.Villa.Section" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/row_unit_metrics" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_sm" />
+</LinearLayout>

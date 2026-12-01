@@ -1,0 +1,437 @@
+{
+  "content_version": 1,
+  "units": [
+    {
+      "id": "ud_anatomia_funcional",
+      "module_id": "mp_01",
+      "semester": 1,
+      "title": "Anatomía Funcional",
+      "credits": 4,
+      "hours": 90,
+      "introduction": "Acercamiento al estudio de la organización del cuerpo humano y la relación entre sus estructuras y funciones.",
+      "topics": [
+        "Organización general del cuerpo humano.",
+        "Sistemas y estructuras corporales.",
+        "Vocabulario anatómico básico."
+      ],
+      "importance": "Aporta un lenguaje común para comprender los contenidos de la formación sanitaria.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_primeros_auxilios",
+      "module_id": "mp_01",
+      "semester": 1,
+      "title": "Primeros Auxilios",
+      "credits": 4,
+      "hours": 108,
+      "introduction": "Introducción al propósito de los primeros auxilios y al reconocimiento de la importancia de una respuesta organizada ante emergencias.",
+      "topics": [
+        "Finalidad de los primeros auxilios.",
+        "Seguridad y prevención de riesgos.",
+        "Comunicación y reconocimiento de los límites de actuación."
+      ],
+      "importance": "Permite valorar la preparación y la coordinación en el estudio de la respuesta ante emergencias.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_inmunizaciones",
+      "module_id": "mp_01",
+      "semester": 1,
+      "title": "Asistencia en Inmunizaciones",
+      "credits": 4,
+      "hours": 108,
+      "introduction": "Panorama del papel de las inmunizaciones en la prevención y del apoyo formativo a estas actividades.",
+      "topics": [
+        "Conceptos generales de inmunización.",
+        "Prevención y educación en salud.",
+        "Organización y registro en actividades de inmunización."
+      ],
+      "importance": "Relaciona la prevención con la organización de actividades de salud pública.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_actividades_epidemiologia",
+      "module_id": "mp_01",
+      "semester": 1,
+      "title": "Actividades en Epidemiología",
+      "credits": 4,
+      "hours": 90,
+      "introduction": "Introducción al estudio de cómo se distribuyen los eventos de salud en las poblaciones.",
+      "topics": [
+        "Población y eventos de salud.",
+        "Conceptos de frecuencia y distribución.",
+        "Importancia de los registros para la prevención."
+      ],
+      "importance": "Ayuda a comprender el valor de la información colectiva para las acciones de salud.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_educacion_salud",
+      "module_id": "mp_01",
+      "semester": 2,
+      "title": "Educación para la Salud",
+      "credits": 4,
+      "hours": 90,
+      "introduction": "Acercamiento a la comunicación educativa orientada al cuidado y al bienestar de las personas.",
+      "topics": [
+        "Comunicación comprensible y respetuosa.",
+        "Mensajes educativos y materiales de apoyo.",
+        "Participación de personas y comunidades."
+      ],
+      "importance": "Fortalece la comprensión de la educación como parte de la promoción de la salud.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_actividades_salud_publica",
+      "module_id": "mp_01",
+      "semester": 2,
+      "title": "Actividades en Salud Pública",
+      "credits": 7,
+      "hours": 162,
+      "introduction": "Panorama de las acciones colectivas relacionadas con la promoción y la prevención en salud.",
+      "topics": [
+        "Salud individual y colectiva.",
+        "Promoción y prevención.",
+        "Organización de actividades comunitarias."
+      ],
+      "importance": "Sitúa el aprendizaje de enfermería dentro de las necesidades de una población.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_actividades_salud_comunitaria",
+      "module_id": "mp_01",
+      "semester": 2,
+      "title": "Actividades en Salud Comunitaria",
+      "credits": 4,
+      "hours": 108,
+      "introduction": "Introducción a la relación entre comunidad, participación y actividades de cuidado.",
+      "topics": [
+        "Comunidad y entorno.",
+        "Participación comunitaria.",
+        "Comunicación y trabajo en equipo."
+      ],
+      "importance": "Permite reconocer la importancia del contexto y del trato cercano en actividades de salud.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_documentacion_salud",
+      "module_id": "mp_02",
+      "semester": 3,
+      "title": "Documentación en Salud",
+      "credits": 1,
+      "hours": 36,
+      "introduction": "Acercamiento al papel de la documentación y de los registros en la organización de la atención.",
+      "topics": [
+        "Finalidad de los documentos de salud.",
+        "Claridad y organización de la información.",
+        "Confidencialidad y responsabilidad en el registro."
+      ],
+      "importance": "Resalta la importancia de documentar de forma clara y respetar la información de las personas.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_bioseguridad",
+      "module_id": "mp_02",
+      "semester": 3,
+      "title": "Bioseguridad",
+      "credits": 4,
+      "hours": 90,
+      "introduction": "Introducción a los principios generales de prevención de riesgos en los espacios de formación sanitaria.",
+      "topics": [
+        "Riesgos en el entorno de atención.",
+        "Conceptos generales de protección.",
+        "Responsabilidad y cultura de prevención."
+      ],
+      "importance": "Ayuda a comprender por qué la seguridad forma parte de todas las actividades formativas.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_basica_hospitalaria",
+      "module_id": "mp_02",
+      "semester": 3,
+      "title": "Asistencia Básica Hospitalaria",
+      "credits": 8,
+      "hours": 180,
+      "introduction": "Panorama del apoyo a los cuidados básicos y de la organización del entorno hospitalario.",
+      "topics": [
+        "Entorno hospitalario y trabajo en equipo.",
+        "Trato digno y comunicación.",
+        "Necesidades generales de apoyo y cuidado."
+      ],
+      "importance": "Relaciona la atención centrada en la persona con la organización de los cuidados.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_nutricion_dietas",
+      "module_id": "mp_02",
+      "semester": 3,
+      "title": "Nutrición y Dietas",
+      "credits": 4,
+      "hours": 90,
+      "introduction": "Acercamiento a conceptos generales de alimentación y su relación con el cuidado de las personas.",
+      "topics": [
+        "Conceptos de alimentación y nutrición.",
+        "Diversidad de necesidades alimentarias.",
+        "Comunicación y registro en el apoyo alimentario."
+      ],
+      "importance": "Permite reconocer la alimentación como un tema de estudio dentro de la formación integral.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_procedimientos_invasivos_no_invasivos",
+      "module_id": "mp_02",
+      "semester": 4,
+      "title": "Procedimientos invasivos y no invasivos",
+      "credits": 3,
+      "hours": 72,
+      "introduction": "Presentación general de estas categorías de procedimientos y del papel del apoyo técnico durante su aprendizaje.",
+      "topics": [
+        "Diferencias conceptuales entre categorías.",
+        "Organización de materiales y entorno.",
+        "Comunicación, seguridad y supervisión profesional."
+      ],
+      "importance": "Ubica las categorías de procedimientos y la organización del apoyo dentro de la formación asistencial.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_administracion_medicamentos",
+      "module_id": "mp_02",
+      "semester": 4,
+      "title": "Asistencia en la Administración de Medicamentos",
+      "credits": 4,
+      "hours": 90,
+      "introduction": "Introducción al tema de medicamentos como parte de la formación asistencial y del trabajo bajo supervisión.",
+      "topics": [
+        "Terminología general de medicamentos.",
+        "Responsabilidad, comunicación y supervisión.",
+        "Importancia de los registros y de la seguridad."
+      ],
+      "importance": "Refuerza la comprensión del papel de la responsabilidad, los registros y la supervisión en la formación asistencial.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_muestras_biologicas",
+      "module_id": "mp_02",
+      "semester": 4,
+      "title": "Muestras Biológicas",
+      "credits": 3,
+      "hours": 72,
+      "introduction": "Panorama de las muestras biológicas como tema de estudio y de su relación con los procesos de atención.",
+      "topics": [
+        "Concepto y tipos generales de muestras.",
+        "Identificación y documentación.",
+        "Confidencialidad y seguridad del proceso."
+      ],
+      "importance": "Ayuda a reconocer la importancia de la organización, la identificación y la trazabilidad.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_usuario_patologias",
+      "module_id": "mp_02",
+      "semester": 4,
+      "title": "Asistencia al Usuario con Patologías",
+      "credits": 3,
+      "hours": 72,
+      "introduction": "Acercamiento al apoyo y al trato de personas con diversas condiciones de salud durante la formación.",
+      "topics": [
+        "Necesidades de apoyo de la persona.",
+        "Comunicación y trato respetuoso.",
+        "Trabajo coordinado con el equipo de salud."
+      ],
+      "importance": "Promueve una mirada centrada en la persona y en la coordinación del apoyo asistencial.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_usuario_quirurgico",
+      "module_id": "mp_02",
+      "semester": 4,
+      "title": "Asistencia al Usuario Quirúrgico",
+      "credits": 5,
+      "hours": 126,
+      "introduction": "Introducción al entorno de atención quirúrgica y a la importancia de la organización del apoyo.",
+      "topics": [
+        "Entorno y equipo de atención quirúrgica.",
+        "Comunicación y acompañamiento.",
+        "Seguridad y organización del apoyo."
+      ],
+      "importance": "Permite ubicar el acompañamiento y la organización del apoyo dentro de la asistencia quirúrgica.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_atencion_salud_materna",
+      "module_id": "mp_03",
+      "semester": 5,
+      "title": "Atención en Salud Materna",
+      "credits": 4,
+      "hours": 90,
+      "introduction": "Panorama de la salud materna como ámbito de formación y del acompañamiento respetuoso a las personas.",
+      "topics": [
+        "Salud materna como área de estudio.",
+        "Comunicación y trato digno.",
+        "Papel del apoyo y del trabajo en equipo."
+      ],
+      "importance": "Amplía la comprensión de las necesidades de atención en diferentes etapas de vida.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_salud_nino_adolescente",
+      "module_id": "mp_03",
+      "semester": 5,
+      "title": "Salud del Niño y Adolescente",
+      "credits": 5,
+      "hours": 126,
+      "introduction": "Introducción a las particularidades generales del cuidado en la niñez y la adolescencia.",
+      "topics": [
+        "Etapas de desarrollo como tema de estudio.",
+        "Comunicación con personas y familias.",
+        "Entornos de apoyo y bienestar."
+      ],
+      "importance": "Permite reconocer la diversidad de necesidades de apoyo según la etapa de vida.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_adulto_mayor",
+      "module_id": "mp_03",
+      "semester": 5,
+      "title": "Asistencia al Adulto Mayor",
+      "credits": 5,
+      "hours": 126,
+      "introduction": "Acercamiento al apoyo a las personas mayores desde una perspectiva de respeto y dignidad.",
+      "topics": [
+        "Envejecimiento y diversidad de experiencias.",
+        "Autonomía y trato respetuoso.",
+        "Comunicación y redes de apoyo."
+      ],
+      "importance": "Favorece la comprensión de una atención que reconoce la historia y las preferencias de cada persona.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_enfermeria_salud_mental",
+      "module_id": "mp_03",
+      "semester": 5,
+      "title": "Asistencia de Enfermería en Salud Mental",
+      "credits": 4,
+      "hours": 90,
+      "introduction": "Panorama de la salud mental como parte del bienestar y de la formación de apoyo en enfermería.",
+      "topics": [
+        "Bienestar y salud mental.",
+        "Comunicación respetuosa y escucha.",
+        "Trabajo en equipo y límites del rol formativo."
+      ],
+      "importance": "Integra el respeto y la comunicación en el estudio de la atención y el bienestar.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_fisioterapia_rehabilitacion",
+      "module_id": "mp_03",
+      "semester": 6,
+      "title": "Asistencia en Fisioterapia y Rehabilitación",
+      "credits": 5,
+      "hours": 126,
+      "introduction": "Introducción al ámbito de la rehabilitación y al apoyo formativo relacionado con la autonomía de las personas.",
+      "topics": [
+        "Finalidad general de la rehabilitación.",
+        "Participación y autonomía.",
+        "Comunicación y trabajo con equipos especializados."
+      ],
+      "importance": "Ubica el apoyo técnico y la participación de la persona dentro del trabajo de equipos especializados.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_salud_bucal",
+      "module_id": "mp_03",
+      "semester": 6,
+      "title": "Asistencia en Salud Bucal",
+      "credits": 3,
+      "hours": 72,
+      "introduction": "Acercamiento a la salud bucal como área de formación y al apoyo en su entorno de atención.",
+      "topics": [
+        "Salud bucal como parte del bienestar.",
+        "Entorno de atención y organización.",
+        "Comunicación educativa y trabajo en equipo."
+      ],
+      "importance": "Permite reconocer la relación de la salud bucal con la atención integral y la organización del apoyo.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_medicina_alternativa",
+      "module_id": "mp_03",
+      "semester": 6,
+      "title": "Asistencia en Medicina Alternativa",
+      "credits": 4,
+      "hours": 90,
+      "introduction": "Presentación de la denominación incluida en el itinerario histórico proporcionado y de su contexto formativo.",
+      "topics": [
+        "Terminología presente en el itinerario.",
+        "Lectura crítica de información y fuentes.",
+        "Comunicación y límites del ámbito formativo."
+      ],
+      "importance": "Sitúa una denominación curricular histórica que requiere revisión docente e institucional.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    },
+    {
+      "id": "ud_asistencia_usuario_oncologico",
+      "module_id": "mp_03",
+      "semester": 6,
+      "title": "Asistencia al Usuario Oncológico",
+      "credits": 5,
+      "hours": 126,
+      "introduction": "Introducción al apoyo a personas atendidas en el ámbito oncológico y a la importancia del trato humano.",
+      "topics": [
+        "Entorno de atención oncológica.",
+        "Comunicación y acompañamiento respetuoso.",
+        "Trabajo en equipo y necesidades generales de apoyo."
+      ],
+      "importance": "Amplía la mirada sobre el acompañamiento y el apoyo en la atención especializada.",
+      "source": "Nombre, semestre, horas y créditos: itinerario formativo proporcionado, página 1. Introducción, temas e importancia: contenido referencial de VillaSalud, pendiente de revisión docente.",
+      "validation_status": "referential_pending_review",
+      "visual_asset": null
+    }
+  ]
+}

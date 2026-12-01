@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">VillaSalud</string>
     <string name="institution">IESTP Villa María</string>
@@ -57,13 +57,10 @@
     <string name="pending_label">En preparación</string>
     <string name="pending_explanation">Este destino forma parte del Hito 1. Su contenido todavía no está disponible.</string>
     <string name="planned_title">Qué encontrarás más adelante</string>
-    <string name="career_planned">Presentación de la carrera, formación y campo ocupacional, con información institucional revisada.</string>
-    <string name="competencies_planned">Un catálogo de competencias con descripciones y su relación con los cuidados básicos.</string>
     <string name="units_planned">Unidades educativas con contenidos locales y recursos revisados por especialistas.</string>
     <string name="instruments_planned">Fichas educativas de instrumentos, sus usos y recursos gráficos verificados.</string>
     <string name="activities_planned">Ejercicios de aprendizaje que permitirán practicar y registrar avances reales.</string>
     <string name="quizzes_planned">Preguntas, validación de respuestas y retroalimentación educativa.</string>
-    <string name="hito_2">Contenido previsto para el Hito 2</string>
     <string name="hito_3">Contenido previsto para el Hito 3</string>
     <string name="hito_4">Contenido previsto para el Hito 4</string>
     <string name="hito_5">Contenido previsto para el Hito 5</string>
@@ -83,4 +80,94 @@
     <string name="storage_error">No se pudo acceder a los datos locales. Inténtalo nuevamente.</string>
     <string name="retry">Reintentar</string>
     <string name="close">Cerrar</string>
+    <string name="career_intro_label">CONOCE ENFERMERÍA TÉCNICA</string>
+    <string name="career_presentation">Una formación para cuidar a las personas</string>
+    <string name="career_overview">Presentación de la carrera</string>
+    <string name="career_duration">Duración según el itinerario</string>
+    <string name="career_duration_value">%1$s · %2$s</string>
+    <string name="career_qualification">Título profesional</string>
+    <string name="career_profile">Perfil formativo</string>
+    <string name="career_profile_note">Síntesis basada en la descripción institucional proporcionada.</string>
+    <string name="career_field_title">Campo laboral referencial</string>
+    <string name="career_field_note">Orientación general pendiente de revisión institucional. No representa una oferta de empleo.</string>
+    <string name="curriculum_overview">Itinerario formativo proporcionado</string>
+    <string name="curriculum_summary">%1$s en total · %2$s en total\nFormación específica: %3$s y %4$s\nFormación transversal: %5$s</string>
+    <string name="curriculum_scope">Las 24 unidades mostradas corresponden a la formación específica. El itinerario también incluye formación transversal; no se dispone de sus nombres de asignaturas.</string>
+    <string name="curriculum_validity">Vigencia curricular pendiente de confirmación institucional</string>
+    <string name="curriculum_historical">Referencias del documento proporcionado:</string>
+    <string name="open_catalog">Explorar el catálogo de competencias</string>
+    <string name="open_route">Ver la ruta de seis semestres</string>
+    <string name="gallery_title">Galería institucional</string>
+    <string name="gallery_empty_title">Las imágenes de nuestra carrera llegarán aquí</string>
+    <string name="gallery_empty_description">Aún no se han incorporado fotografías institucionales autorizadas. Este espacio está preparado para recibirlas.</string>
+    <string name="contact_title">Contacto institucional</string>
+    <string name="contact_address">Dirección: %1$s</string>
+    <string name="contact_phone">Teléfono: %1$s</string>
+    <string name="contact_day">Turno diurno: %1$s</string>
+    <string name="contact_night">Turno nocturno: %1$s</string>
+    <string name="official_page">Abrir página oficial (requiere Internet)</string>
+    <string name="no_browser">No hay una aplicación disponible para abrir la página oficial.</string>
+    <string name="catalog_intro">Explora la formación específica</string>
+    <string name="catalog_totals">%1$s · %2$s · %3$s de formación específica</string>
+    <string name="catalog_explanation">Consulta los módulos y sus unidades del itinerario proporcionado. Las síntesis introductorias son referenciales y están pendientes de revisión docente.</string>
+    <string name="module_code">MP %1$02d</string>
+    <string name="module_metrics">Semestres %1$s–%2$s\n%3$s · %4$s · %5$s</string>
+    <string name="module_units_title">Unidades didácticas específicas</string>
+    <string name="module_activities_title">Actividades formativas: síntesis referencial</string>
+    <string name="module_activities_note">Síntesis de las descripciones generales del encargo. No constituye una lista de competencias oficiales.</string>
+    <string name="unit_metrics">Semestre %1$s · %2$s · %3$s</string>
+    <string name="unit_module">Módulo profesional: %1$s</string>
+    <string name="unit_introduction">Introducción referencial</string>
+    <string name="unit_topics">Temas generales de estudio (referenciales)</string>
+    <string name="unit_importance">Importancia dentro de la formación (referencial)</string>
+    <string name="unit_validation">Contenido referencial · Pendiente de revisión docente</string>
+    <string name="unit_validation_note">El nombre y la ubicación curricular proceden del itinerario proporcionado. La introducción, los temas y la importancia son orientativos y no constituyen el sílabo oficial de Enfermería Técnica.</string>
+    <string name="unit_visual_title">Recursos visuales</string>
+    <string name="unit_visual_pending">Aún no hay recursos visuales autorizados para esta ficha.</string>
+    <string name="source_title">Fuente y validación</string>
+    <string name="route_title">Tu ruta formativa</string>
+    <string name="route_intro">Recorre los seis semestres y abre las fichas de las unidades específicas.</string>
+    <string name="semester_label">Selecciona un semestre</string>
+    <string name="semester_name">Semestre %1$s</string>
+    <string name="semester_module">Módulo de este semestre: %1$s</string>
+    <string name="route_count">%1$s de formación específica en este semestre</string>
+    <string name="content_unavailable">No se pudo mostrar este contenido</string>
+    <string name="content_load_error">Los archivos locales no están disponibles o necesitan revisión. Puedes volver al catálogo o intentarlo de nuevo.</string>
+    <string name="content_invalid_id">No se encontró el módulo o la unidad solicitada. Abre una ficha desde el catálogo.</string>
+    <string name="back_catalog">Ir al catálogo</string>
+    <string name="content_bullet">• %1$s</string>
+    <string name="catalog_title_heading">Catálogo de competencias</string>
+    <string name="career_source_title">Fuentes de la información</string>
+    <string-array name="semester_numbers">
+        <item>I</item>
+        <item>II</item>
+        <item>III</item>
+        <item>IV</item>
+        <item>V</item>
+        <item>VI</item>
+    </string-array>
+    <plurals name="year_count">
+        <item quantity="one">%1$d año</item>
+        <item quantity="other">%1$d años</item>
+    </plurals>
+    <plurals name="semester_count">
+        <item quantity="one">%1$d semestre</item>
+        <item quantity="other">%1$d semestres</item>
+    </plurals>
+    <plurals name="credit_count">
+        <item quantity="one">%1$d crédito</item>
+        <item quantity="other">%1$d créditos</item>
+    </plurals>
+    <plurals name="hour_count">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <plurals name="module_count">
+        <item quantity="one">%1$d módulo profesional</item>
+        <item quantity="other">%1$d módulos profesionales</item>
+    </plurals>
+    <plurals name="unit_count">
+        <item quantity="one">%1$d unidad</item>
+        <item quantity="other">%1$d unidades</item>
+    </plurals>
 </resources>

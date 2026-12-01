@@ -1,0 +1,54 @@
+{
+  "fecha": "2026-12-01",
+  "zona": "America/Lima",
+  "assembleDebug": "aprobado",
+  "testDebugUnitTest": {
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lintDebug": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "connectedDebugAndroidTest": {
+    "tests": 27,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "clases_instrumentadas": {
+    "pe.edu.iestpvillamaria.villasalud.data.CurriculumContentTest": 4,
+    "pe.edu.iestpvillamaria.villasalud.database.ProfileDatabaseTest": 7,
+    "pe.edu.iestpvillamaria.villasalud.ui.CurriculumNavigationTest": 7,
+    "pe.edu.iestpvillamaria.villasalud.ui.NavigationTest": 9
+  },
+  "offline": {
+    "wifi_on": 0,
+    "mobile_data": 0,
+    "permiso_INTERNET": false
+  },
+  "entorno": "AVD aislado VillaSalud_H2_Test, Android 17; imagen android-37.1, resolución 1080x2400 y densidad 420",
+  "versiones_conservadas": {
+    "AGP": "9.5.3",
+    "Gradle": "9.6.0",
+    "minSdk": 24,
+    "compileSdk": 37,
+    "targetSdk": 37
+  },
+  "repeticion_capturas": {
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "apk": {
+    "path": "app\\build\\outputs\\apk\\debug\\app-debug.apk",
+    "bytes": 8360632,
+    "sha256": "bf721d0d6c1a4441610edf432c850920d6a3600cd73f61df5eb2d7818c722124"
+  },
+  "capturas_revisadas": 15,
+  "ensamblado_final": "aprobado tras la corrección de documentación en assets/content/README.txt; lógica y JSON sin cambios",
+  "avd_temporal_retirado": true
+}

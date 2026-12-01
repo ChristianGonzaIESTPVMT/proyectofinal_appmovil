@@ -1,0 +1,76 @@
+Inventario H2 sin commit ni push.
+Los tres documentos de docs/fuentes son archivos proporcionados por el usuario;
+se mantienen sin modificar y sus huellas figuran en fuentes-recibidas.json.
+Gradle, SDK, dependencias, database y ProfileRepository no se modificaron.
+
+ M AGENTS.md
+ M README.md
+ M app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/ui/NavigationTest.java
+ M app/src/main/AndroidManifest.xml
+ M app/src/main/assets/content/README.txt
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/carrera/CarreraActivity.java
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/common/BaseActivity.java
+ M app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/competencias/CompetenciasActivity.java
+ M app/src/main/res/layout/include_back.xml
+ M app/src/main/res/values/strings.xml
+ M docs/IDENTIDAD_VISUAL.md
+ M docs/PLAN_DESARROLLO.md
+ M docs/REQUERIMIENTOS.md
+?? app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/data/CurriculumContentTest.java
+?? app/src/androidTest/java/pe/edu/iestpvillamaria/villasalud/ui/CurriculumNavigationTest.java
+?? app/src/main/assets/content/curriculum_units.json
+?? app/src/main/assets/content/institutional_info.json
+?? app/src/main/assets/content/professional_modules.json
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/adapters/CurriculumUnitAdapter.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/adapters/ProfessionalModuleAdapter.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/data/CurriculumRepository.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/CurriculumCatalog.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/CurriculumUnit.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/InstitutionalInfo.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/models/ProfessionalModule.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/common/CurriculumActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/common/CurriculumUi.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/competencias/FichaUnidadActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/competencias/ModuloProfesionalActivity.java
+?? app/src/main/java/pe/edu/iestpvillamaria/villasalud/ui/competencias/RutaFormativaActivity.java
+?? app/src/main/res/drawable/bg_notice.xml
+?? app/src/main/res/drawable/ic_gallery.xml
+?? app/src/main/res/drawable/ic_info.xml
+?? app/src/main/res/layout/activity_career.xml
+?? app/src/main/res/layout/activity_content_error.xml
+?? app/src/main/res/layout/activity_curriculum_list.xml
+?? app/src/main/res/layout/activity_curriculum_unit.xml
+?? app/src/main/res/layout/header_catalog.xml
+?? app/src/main/res/layout/header_curriculum_route.xml
+?? app/src/main/res/layout/header_professional_module.xml
+?? app/src/main/res/layout/item_curriculum_unit.xml
+?? app/src/main/res/layout/item_professional_module.xml
+?? app/src/main/res/layout/item_semester.xml
+?? app/src/test/java/pe/edu/iestpvillamaria/villasalud/models/CurriculumCatalogTest.java
+?? docs/HITO_02.md
+?? docs/RECURSOS_MULTIMEDIA.md
+?? docs/evidencias/hito-02/01-nuestra-carrera.png
+?? docs/evidencias/hito-02/02-galeria-pendiente.png
+?? docs/evidencias/hito-02/03-catalogo.png
+?? docs/evidencias/hito-02/04-modulo-profesional.png
+?? docs/evidencias/hito-02/05-ficha-unidad.png
+?? docs/evidencias/hito-02/06-ruta-semestre-i.png
+?? docs/evidencias/hito-02/07-ruta-semestre-vi.png
+?? docs/evidencias/hito-02/08-ficha-semestre-vi.png
+?? docs/evidencias/hito-02/09-identificador-invalido.png
+?? docs/evidencias/hito-02/10-tarjetas-de-modulos.png
+?? docs/evidencias/hito-02/11-catalogo-texto-200.png
+?? docs/evidencias/hito-02/12-ficha-texto-200.png
+?? docs/evidencias/hito-02/13-ruta-texto-200.png
+?? docs/evidencias/hito-02/14-carrera-horizontal.png
+?? docs/evidencias/hito-02/15-catalogo-horizontal.png
+?? docs/evidencias/hito-02/README.md
+?? docs/evidencias/hito-02/archivos-cambiados.txt
+?? docs/evidencias/hito-02/capturas-repeticion.xml
+?? docs/evidencias/hito-02/fuentes-recibidas.json
+?? docs/evidencias/hito-02/instrumentadas-completas.xml
+?? docs/evidencias/hito-02/resultados-gradle.json
+?? docs/evidencias/hito-02/verificacion-dispositivo.json
+?? docs/fuentes/IntinerarioEnfermeria.pdf
+?? "docs/fuentes/SILABO APLIC MOVL 2026 II (1).pdf"
+?? "docs/fuentes/cls 14-15 pc apps proyecto final DIURNO.docx"

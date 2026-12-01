@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/row_module_card" android:padding="@dimen/space_lg" android:background="@drawable/bg_card" android:minHeight="@dimen/touch_target">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/row_module_code" android:textAppearance="@style/Text.Villa.Eyebrow" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/row_module_title" android:textAppearance="@style/Text.Villa.Section" android:layout_marginTop="@dimen/space_sm" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/row_module_summary" android:textAppearance="@style/Text.Villa.Secondary" android:layout_marginTop="@dimen/space_sm" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/row_module_metrics" android:textAppearance="@style/Text.Villa.Caption" android:layout_marginTop="@dimen/space_md" />
+</LinearLayout>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="27" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-01T11:20:57" hostname="localhost">
+  <testsuite name="pe.edu.iestpvillamaria.villasalud.data.CurriculumContentTest" tests="4" failures="0" errors="0" skipped="0" time="0.247" timestamp="2026-12-01T11:20:57" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="referentialStatusAndEmptyGalleryAreExplicit" classname="pe.edu.iestpvillamaria.villasalud.data.CurriculumContentTest" time="0.141" />
+    <testcase name="loadsExactInstitutionAndModuleTotals" classname="pe.edu.iestpvillamaria.villasalud.data.CurriculumContentTest" time="0.035" />
+    <testcase name="semesterDistributionMatchesProvidedItinerary" classname="pe.edu.iestpvillamaria.villasalud.data.CurriculumContentTest" time="0.024" />
+    <testcase name="rejectsMalformedJsonBrokenRelationshipsAndUnsupportedVersions" classname="pe.edu.iestpvillamaria.villasalud.data.CurriculumContentTest" time="0.047" />
+  </testsuite>
+  <testsuite name="pe.edu.iestpvillamaria.villasalud.database.ProfileDatabaseTest" tests="7" failures="0" errors="0" skipped="0" time="0.503" timestamp="2026-12-01T11:20:57" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="persistsAcrossHelperAndRepositoryReopening" classname="pe.edu.iestpvillamaria.villasalud.database.ProfileDatabaseTest" time="0.102" />
+    <testcase name="readingAsGuestDoesNotInsertProfile" classname="pe.edu.iestpvillamaria.villasalud.database.ProfileDatabaseTest" time="0.043" />
+    <testcase name="versionAndOnlyNecessaryTableAreCreated" classname="pe.edu.iestpvillamaria.villasalud.database.ProfileDatabaseTest" time="0.041" />
+    <testcase name="sqlConstraintRejectsSecondProfile" classname="pe.edu.iestpvillamaria.villasalud.database.ProfileDatabaseTest" time="0.036" />
+    <testcase name="clearingNameKeepsSameProfile" classname="pe.edu.iestpvillamaria.villasalud.database.ProfileDatabaseTest" time="0.079" />
+    <testcase name="editingPreservesIdentityAndDoesNotDuplicate" classname="pe.edu.iestpvillamaria.villasalud.database.ProfileDatabaseTest" time="0.109" />
+    <testcase name="rejectsInvalidNameWithoutOverwriting" classname="pe.edu.iestpvillamaria.villasalud.database.ProfileDatabaseTest" time="0.093" />
+  </testsuite>
+  <testsuite name="pe.edu.iestpvillamaria.villasalud.ui.CurriculumNavigationTest" tests="7" failures="0" errors="0" skipped="0" time="365.605" timestamp="2026-12-01T11:20:57" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="captureRealHitoTwoScreens" classname="pe.edu.iestpvillamaria.villasalud.ui.CurriculumNavigationTest" time="46.709" />
+    <testcase name="routeSpinnerCoversSixSemestersAndRetainsSelectionOnRecreation" classname="pe.edu.iestpvillamaria.villasalud.ui.CurriculumNavigationTest" time="60.553" />
+    <testcase name="invalidUnitIdsHaveRecoverableState" classname="pe.edu.iestpvillamaria.villasalud.ui.CurriculumNavigationTest" time="15.169" />
+    <testcase name="invalidModuleAndSemesterExtrasDoNotCrash" classname="pe.edu.iestpvillamaria.villasalud.ui.CurriculumNavigationTest" time="10.884" />
+    <testcase name="browsingPreservesExistingProfileIdentityNameAndCreationTime" classname="pe.edu.iestpvillamaria.villasalud.ui.CurriculumNavigationTest" time="19.694" />
+    <testcase name="allTwentyFourUnitSheetsOpenFromTheirModuleListsWithoutProfile" classname="pe.edu.iestpvillamaria.villasalud.ui.CurriculumNavigationTest" time="203.256" />
+    <testcase name="careerShowsEmptyGalleryAndAllowsLearningAsGuest" classname="pe.edu.iestpvillamaria.villasalud.ui.CurriculumNavigationTest" time="9.340" />
+  </testsuite>
+  <testsuite name="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" tests="9" failures="0" errors="0" skipped="0" time="255.790" timestamp="2026-12-01T11:20:57" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="detailTabSelectionClearsDetailAndKeepsCorrectRoute" classname="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" time="28.202" />
+    <testcase name="captureRealHitoOneScreens" classname="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" time="36.280" />
+    <testcase name="profileIsOptionalAndCanBeSkippedWithoutCreatingRecord" classname="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" time="19.688" />
+    <testcase name="learningRouteReachesAllEducationalModulesAsGuest" classname="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" time="35.066" />
+    <testcase name="savesEditsAndRestoresNameAfterActivityRelaunch" classname="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" time="31.685" />
+    <testcase name="profileValidationPreventsOversizedName" classname="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" time="15.354" />
+    <testcase name="discoveryRouteReachesItsModulesWithoutProfile" classname="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" time="30.309" />
+    <testcase name="switchesRoutesAndReturnsHomeWithoutAccumulatingScreens" classname="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" time="53.522" />
+    <testcase name="profileDraftSurvivesActivityRecreation" classname="pe.edu.iestpvillamaria.villasalud.ui.NavigationTest" time="5.684" />
+  </testsuite>
+</testsuites>

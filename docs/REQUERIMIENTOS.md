@@ -7,11 +7,11 @@ Aplicaciones Móviles, IESTP Villa María, sílabo 2026-II. La aplicación prese
 Enfermería Técnica y prepara un recorrido educativo offline de cuidados básicos.
 El catálogo de competencias y el cuestionario son los dos pilares del proyecto.
 
-| Módulo | Función prevista | Alcance de H1 |
+| Módulo | Función prevista | Estado tras H2 |
 |---|---|---|
 | M01 Inicio | Bienvenida y acceso a las rutas | Implementado; Explora es auxiliar |
-| M02 Nuestra carrera | Presentación institucional y campo ocupacional | Destino pendiente H2 |
-| M03 Catálogo de competencias | Capacidades profesionales y descripciones | Destino pendiente H2 |
+| M02 Nuestra carrera | Presentación institucional y campo ocupacional | Funcional, campo laboral referencial |
+| M03 Catálogo de competencias | Módulos y unidades de formación específica | 3 módulos, 24 fichas, ruta de 6 semestres |
 | M04 Aprende | Unidades educativas | Panel implementado; unidades pendientes H3 |
 | M05 Instrumental médico | Fichas y recursos educativos | Destino pendiente H4, compartido entre rutas |
 | M06 Actividades de aprendizaje | Práctica educativa | Destino pendiente H5 |
@@ -35,7 +35,7 @@ Aprende y Progreso. Carga y perfil son pantallas de soporte.
 ## Reglas de negocio
 
 1. Sin login, autenticación externa, correo, DNI ni contraseña.
-2. Sin permisos Android ni conexión de red para el uso de H1.
+2. Sin permisos Android ni conexión de red para el contenido principal de H1 y H2.
 3. El nombre o apodo es opcional: vacío significa invitado; máximo 30 puntos de código.
    Se recortan y agrupan espacios Unicode; se rechazan controles e invisibles de formato.
 4. Consultar la app o cambiar de ruta no crea perfiles. Omitir el formulario no modifica
@@ -80,3 +80,25 @@ Java y XML, Activities/Intents, SQLiteOpenHelper, SQL, OnClick, validaciones, co
 bucles, métodos y recursos Android. ListView/ArrayAdapter cuando se incorporen listas.
 Los complementos usados se justifican en IDENTIDAD_VISUAL.md y HITO_01.md.
 Prohibidas las tecnologías y arquitecturas avanzadas enumeradas en AGENTS.md.
+
+## Catálogo e información institucional de H2
+
+Se incorporan Nuestra carrera, catálogo, detalle de módulo profesional, ficha reutilizable
+por id y ruta formativa con Spinner. Continúan siendo ocho módulos funcionales; las
+pantallas curriculares de detalle son vistas internas de M03.
+
+Datos curriculares del itinerario: 6 semestres, 3 años, 24 unidades específicas,
+134 créditos y 3240 horas totales; formación específica de 101 créditos y 2430 horas,
+y 810 horas transversales. Módulos: MP 01 (31 créditos, 756 horas, 7 unidades), MP 02
+(35, 828, 9) y MP 03 (35, 846, 8). Distribución de unidades I–VI: 4, 3, 4, 5, 4, 4.
+La vigencia actual del documento debe ser confirmada por la institución.
+
+Las descripciones generales de módulos y actividades son síntesis referenciales del
+encargo, no competencias oficiales. Cada ficha diferencia datos curriculares de su
+introducción, temas e importancia, todos referenciales y pendientes de revisión docente.
+El campo laboral es orientativo. No se inventan cursos transversales ni admisión.
+
+Contenido local actualizable en tres JSON, fuera de Activities y SQLite. El cargador
+rechaza relaciones o sumas inconsistentes, ids duplicados y versiones de contenido
+no soportadas. Los ids inválidos recibidos por Intent muestran un estado recuperable.
+No se crean perfiles o avances por explorar el catálogo, la carrera o la ruta.

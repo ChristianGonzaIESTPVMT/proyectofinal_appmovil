@@ -67,7 +67,13 @@ public class NavigationTest {
             for (int title : new int[]{R.string.career_title, R.string.competencies_card_title,
                     R.string.instruments_title}) {
                 onView(withText(title)).perform(scrollTo(), click());
-                onView(withText(R.string.pending_label)).check(matches(isDisplayed()));
+                if (title == R.string.career_title) {
+                    onView(withId(R.id.career_program)).check(matches(withText(R.string.program)));
+                } else if (title == R.string.competencies_card_title) {
+                    onView(withId(R.id.catalog_totals)).check(matches(isDisplayed()));
+                } else {
+                    onView(withText(R.string.pending_label)).check(matches(isDisplayed()));
+                }
                 checkNavigation(R.id.nav_explore);
                 pressBack();
                 onView(withId(R.id.dashboard_title)).check(matches(withText(R.string.explore_title)));
@@ -175,7 +181,7 @@ public class NavigationTest {
             capture("01-inicio");
             onView(withId(R.id.nav_explore)).perform(click());
             capture("02-explora");
-            onView(withText(R.string.career_title)).perform(scrollTo(), click());
+            onView(withText(R.string.instruments_title)).perform(scrollTo(), click());
             capture("03-modulo-pendiente");
             onView(withId(R.id.nav_learn)).perform(click());
             capture("04-aprende-invitado");

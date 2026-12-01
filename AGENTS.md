@@ -25,7 +25,7 @@ IESTP Villa María, sílabo 2026-II. Estas reglas rigen todos los hitos.
 
 ## Organización y alcance
 
-- Implementar únicamente el hito autorizado. H1 prepara destinos pendientes; no desarrollar H2.
+- Implementar únicamente el hito autorizado. H2 está autorizado: Nuestra carrera y Competencias. No iniciar H3 sin autorización.
 - Ocho módulos: Inicio, Nuestra carrera, Competencias, Aprende, Instrumental,
   Actividades, Cuestionarios y Progreso. Explora, carga y perfil son pantallas auxiliares.
 - Paquetes ui por módulo; database para esquema/helper, data para operaciones,

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ListView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/curriculum_list"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/space_lg"
+    android:clipToPadding="false"
+    android:divider="@color/transparent"
+    android:dividerHeight="@dimen/space_md"/>

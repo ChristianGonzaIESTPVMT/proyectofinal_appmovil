@@ -72,3 +72,25 @@ Modo claro prioritario en H1 incluso si el sistema usa modo oscuro. Se retiró e
 nocturno vacío de la plantilla; los colores semánticos permiten añadir valores nocturnos
 revisados en otro hito. No se afirma compatibilidad visual completa con modo oscuro.
 Sin animaciones propias, las transiciones quedan bajo el control y las preferencias del sistema.
+
+## Aplicación en H2
+
+Los tres módulos profesionales usan azul con celeste, turquesa profundo con turquesa
+claro y violeta con lavanda. Las tarjetas llevan además MP 01/02/03 y títulos, sin
+depender exclusivamente del color. Son filas XML de ListView con ArrayAdapter;
+los separadores transparentes de 12 dp aportan espacio sin contenedores redundantes.
+
+Las pantallas largas de carrera y ficha usan ScrollView. El catálogo, detalle de módulo
+y ruta usan ListView con cabecera desplazable: no hay listas anidadas en ScrollView.
+Spinner usa filas XML de texto escalable, mínimo 52 dp y etiqueta asociada. Android
+plurals resuelve crédito/créditos, unidad/unidades y demás cantidades.
+
+JSON local es el nuevo complemento: separa datos institucionales y curriculares del
+código y permite actualizarlos sin alterar Activities. Se analiza con org.json del SDK;
+no se añadió ninguna dependencia. La galería y los recursos de fichas tienen estados
+vacíos explícitos, sin fotografías de sustitución ni imágenes generadas.
+
+Las notas de validación usan superficie clara y borde de advertencia; errores de carga
+usan texto rojo; el icono de información usa el color ya existente. Así se aplican los
+colores que H1 reservaba para estados futuros. La advertencia Overdraw en include_back
+se exceptúa solo allí: el ripple pertenece a un control incluido, no al fondo de ventana.

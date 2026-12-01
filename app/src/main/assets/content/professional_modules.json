@@ -1,0 +1,53 @@
+{
+  "content_version": 1,
+  "modules": [
+    {
+      "id": "mp_01",
+      "number": 1,
+      "title": "Atención Primaria en Salud",
+      "first_semester": 1,
+      "last_semester": 2,
+      "credits": 31,
+      "hours": 756,
+      "summary": "Promoción de la salud, prevención de enfermedades y participación en actividades de salud comunitaria.",
+      "formative_activities": [
+        "Promoción de la salud.",
+        "Prevención de enfermedades.",
+        "Participación en actividades de salud comunitaria."
+      ],
+      "source": "Nombres, semestres, horas y créditos: itinerario proporcionado, página 1. Descripción general y actividades: síntesis del encargo H2, referencial y pendiente de revisión docente."
+    },
+    {
+      "id": "mp_02",
+      "number": 2,
+      "title": "Servicios Técnicos de Enfermería Asistencial",
+      "first_semester": 3,
+      "last_semester": 4,
+      "credits": 35,
+      "hours": 828,
+      "summary": "Asistencia en cuidados básicos, atención hospitalaria, preparación de materiales y apoyo en procedimientos clínicos.",
+      "formative_activities": [
+        "Asistencia en cuidados básicos y atención hospitalaria.",
+        "Preparación de materiales.",
+        "Apoyo en procedimientos clínicos."
+      ],
+      "source": "Nombres, semestres, horas y créditos: itinerario proporcionado, página 1. Descripción general y actividades: síntesis del encargo H2, referencial y pendiente de revisión docente."
+    },
+    {
+      "id": "mp_03",
+      "number": 3,
+      "title": "Servicios Técnicos de Enfermería Especializada",
+      "first_semester": 5,
+      "last_semester": 6,
+      "credits": 35,
+      "hours": 846,
+      "summary": "Apoyo en la atención de usuarios en áreas especializadas y actividades formativas relacionadas con diferentes etapas de vida y condiciones de salud.",
+      "formative_activities": [
+        "Apoyo a la atención de usuarios en áreas especializadas.",
+        "Formación relacionada con diferentes etapas de vida.",
+        "Estudio de necesidades de apoyo en distintas condiciones de salud."
+      ],
+      "source": "Nombres, semestres, horas y créditos: itinerario proporcionado, página 1. Descripción general y actividades: síntesis del encargo H2, referencial y pendiente de revisión docente."
+    }
+  ]
+}

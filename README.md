@@ -6,10 +6,15 @@ sobre cuidados básicos. Orientado a conocer Enfermería Técnica y aprender de 
 
 ## Estado
 
-Hito 1: infraestructura, identidad visual provisional, dos rutas libres, navegación,
-perfil opcional y SQLite. Los contenidos de H2 a H7 tienen destinos identificados
-como pendientes. No hay evaluaciones, lecciones terminadas ni estadísticas simuladas.
-El informe y los resultados reales están en [docs/HITO_01.md](docs/HITO_01.md).
+H1 y H2 implementados y verificados. Nuestra carrera reúne la presentación,
+perfil formativo, itinerario, galería vacía y contacto. El catálogo permite explorar
+3 módulos profesionales, 24 fichas y una ruta de 6 semestres con ListView, ArrayAdapter
+y Spinner. Los contenidos principales están en JSON local y no requieren perfil ni red.
+Los módulos educativos de H3 a H7 continúan pendientes; no hay avances simulados.
+
+Informes: [Hito 1](docs/HITO_01.md) y [Hito 2](docs/HITO_02.md).
+El itinerario proporcionado tiene vigencia curricular pendiente de confirmación;
+las introducciones y temas son referenciales y requieren revisión docente.
 
 ## Objetivos y módulos
 
@@ -75,13 +80,39 @@ No introducir opciones que ignoren la validación TLS.
 
 - `ui`: Activities por módulo y estructura común XML; navegación con Intents.
 - `database`: esquema SQL versión 1 y SQLiteOpenHelper.
-- `data`: consultas y guardado del perfil; `models`: datos; `utils`: validación Java.
+- `data`: perfil SQLite y lectura de los tres JSON locales; `models`: perfil y catálogo Java.
+- `adapters`: ArrayAdapter para módulos profesionales y unidades; `utils`: validación del perfil.
 - `res`: textos, colores, dimensiones, estilos, temas, layouts y vectores locales.
-- `assets/content`: espacio reservado para contenido educativo revisado.
+- `assets/content`: institutional_info.json, professional_modules.json y curriculum_units.json.
+  Son datos informativos de H2; las lecciones de Aprende siguen pendientes de H3.
 - [Requerimientos](docs/REQUERIMIENTOS.md), [identidad visual](docs/IDENTIDAD_VISUAL.md),
-  [plan de desarrollo](docs/PLAN_DESARROLLO.md) e [instrucciones para agentes](AGENTS.md).
+  [plan de desarrollo](docs/PLAN_DESARROLLO.md), [plan multimedia](docs/RECURSOS_MULTIMEDIA.md)
+  e [instrucciones para agentes](AGENTS.md).
 
 El perfil admite hasta 30 puntos de código después de normalizar espacios y es opcional.
 No se solicita correo, DNI o contraseña. Los datos quedan en SQLite privado; no se
 incluyen en copias de seguridad o transferencia de bases de datos. Desinstalar la app
 o borrar sus datos elimina el perfil. No se añade telemetría ni se registran nombres en logs.
+
+## Contenido de H2 y mantenimiento
+
+Los nombres, semestres, créditos y horas provienen del itinerario aportado en
+`docs/fuentes/IntinerarioEnfermeria.pdf`; los datos institucionales y de contacto se
+transcribieron del encargo H2. La página oficial es una SPA y su extracción web directa
+no permitió reconfirmar todo el contacto. No se añadieron datos de Admisión 2027.
+
+Actualizar JSON conserva los ids `mp_01` a `mp_03` y `ud_...`; las futuras lecciones
+podrán referenciarlos por `curriculum_unit_id`. El cargador valida duplicados, relaciones,
+semestres y sumas antes de mostrar datos. JSON no requiere una librería adicional:
+se utiliza org.json del SDK. No se han cambiado el esquema SQLite ni sus operaciones.
+
+El enlace oficial abre un navegador externo por decisión del usuario y sí necesita
+conexión en ese navegador; el contenido principal de la app no requiere Internet.
+Las fotos y videos todavía no están disponibles ni autorizados. Ver el plan multimedia.
+Para recuperar capturas H2, sustituir la ruta del argumento additionalTestOutputDir por
+`/sdcard/Android/media/pe.edu.iestpvillamaria.villasalud/hito-02-output`. Las pruebas H2
+escriben sus imágenes en un subdirectorio `hito-02` recuperado por Gradle.
+
+Verificación H2: assembleDebug correcto, 24 pruebas unitarias y 27 instrumentadas
+aprobadas (incluyen las de H1); lintDebug sin errores ni advertencias. La repetición
+específica de capturas también pasó. Ver [evidencias H2](docs/evidencias/hito-02/README.md).

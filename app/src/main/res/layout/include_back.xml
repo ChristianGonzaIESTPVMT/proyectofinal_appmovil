@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Control incluido dentro del contenido; su ripple no duplica el fondo de la ventana. -->
 <ImageButton
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="Overdraw"
     android:id="@+id/back_button"
     android:layout_width="@dimen/touch_target"
     android:layout_height="@dimen/touch_target"

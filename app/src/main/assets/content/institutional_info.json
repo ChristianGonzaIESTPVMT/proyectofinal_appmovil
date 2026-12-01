@@ -1,0 +1,38 @@
+{
+  "content_version": 1,
+  "institution": "IESTP Villa María",
+  "program": "Enfermería Técnica",
+  "qualification": "Profesional Técnico en Enfermería Técnica",
+  "duration_years": 3,
+  "semester_count": 6,
+  "description": "Forma profesionales con competencias para brindar cuidados integrales al paciente en establecimientos de salud. El estudiante desarrolla habilidades en atención asistencial, apoyo en procedimientos clínicos, promoción de la salud y trabajo en equipos multidisciplinarios.",
+  "training_profile": [
+    "Formación para brindar cuidados integrales al paciente en establecimientos de salud.",
+    "Desarrollo de habilidades de atención asistencial y apoyo en procedimientos clínicos.",
+    "Participación en promoción de la salud y trabajo en equipos multidisciplinarios."
+  ],
+  "career_fields": [
+    "Establecimientos de salud con áreas de atención y apoyo asistencial.",
+    "Espacios de promoción de la salud y actividades comunitarias.",
+    "Equipos de apoyo a la atención en diferentes etapas de vida."
+  ],
+  "address": "Av. Prolongación Villa María 391, Villa María del Triunfo.",
+  "phone": "(511) 450 5535",
+  "day_schedule": "8:00 a. m. a 1:00 p. m.",
+  "night_schedule": "5:30 p. m. a 10:00 p. m.",
+  "official_url": "https://iestpvillamaria.edu.pe/programas/enfermeria-tecnica",
+  "institutional_source": "Descripción y datos de contacto proporcionados para el Hito 2 a partir de la página institucional. Contacto y horarios pendientes de reconfirmación institucional.",
+  "curriculum_source": "Itinerario formativo proporcionado: IntinerarioEnfermeria.pdf, página 1.",
+  "curriculum_status": "Vigencia curricular actual pendiente de confirmación institucional.",
+  "historical_references": [
+    "Decreto Supremo N.º 004-2010-ED",
+    "Resolución Directoral N.º 0411-2010-ED"
+  ],
+  "total_credits": 134,
+  "total_hours": 3240,
+  "specific_credits": 101,
+  "specific_hours": 2430,
+  "transversal_hours": 810,
+  "gallery_status": "pending",
+  "gallery_images": []
+}
